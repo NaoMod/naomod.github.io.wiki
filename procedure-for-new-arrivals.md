@@ -15,7 +15,7 @@ let's get started.
       - Toilets: B235, A237, A109
 
   - Responsibilities
-      - look at the page [Responsibilities](responsibilities)
+      - look at the page [Responsibilities][responsibilities]
 
   - Account
       - **TODO**: If you stay more than one month ask the department
@@ -36,7 +36,7 @@ let's get started.
       - You can manage the account from:
           - <https://www.emn.fr/horde/imp/>
       - You can also activate a redirect towards another account: check
-        out the [Redirecting\_e-mails](redirecting-emails)
+        out the [Redirecting\_e-mails][redirecting-emails]
         wiki page. In case you run into any trouble ask the department
         secretary.
 
@@ -98,7 +98,7 @@ let's get started.
   - NaoMod Mailing List
       - atlanmod@imt-atlantique.fr
       - **TODO**: if you are a new member of the team ask the responsible for
-        mailing lists ([see responsibilities](responsibilities)) to be added to
+        mailing lists ([see responsibilities][responsibilities]) to be added to
         the Mailing Lists (of the team, of the department, of the labs...)
       - **TODO**: send to the mailing list of the team an e-mail with your
         contacts: e-mail address for official communication, etc..
@@ -125,7 +125,7 @@ let's get started.
   - ASPIR: Association for École des Mines Staff
       - <http://z-net.emn.fr/aspir/>
 
-  - [Proceedings Repository](proceedings-repository)
+  - [Proceedings Repository][proceedings-repository]
 
 # Arriving
 
@@ -172,7 +172,7 @@ by two bus lines during the day (75, C6) and one during the night (C).
       - Telephone for english speakers: 05 62 16 49 08
 
   - If your accomodation is in Maison des Eleves
-      - Look at the page [Maison des Eleves](practical-info-maison-des-eleves)
+      - Look at the page [Maison des Eleves][practical-info-maison-des-eleves]
         for more informations
       - **TODO**: get the registration letter from MDE, sign it and
         return it to MDE
@@ -182,13 +182,18 @@ by two bus lines during the day (75, C6) and one during the night (C).
           - There is a ethernet socket in your bedroom, close to the
             telephone connector (an inverted T) - There is no wireless
             in your room
-          - Ask for a cable to the hardware responsible ([see responsibilities](responsibilities))
+          - Ask for a cable to the hardware responsible ([see responsibilities][responsibilities])
 
 # At the departure
 
-  - **TODO**: Give hardware to the hardware responsible ([see responsibilities](responsibilities))
+  - **TODO**: Give hardware to the hardware responsible ([see responsibilities][responsibilities])
   - **TODO**: Give key to the department secretary
   - **TODO**: Give card to the department secretary
       - first take your money back from the cafeteria
   - **TODO**: Give your new address to the department secretary (to
     forward mails)
+
+[responsibilities]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/responsibilities
+[redirecting-emails]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/redirecting-emails
+[proceedings-repository]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/proceedings-repository
+[practical-info-maison-des-eleves]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/practical-info-maison-des-eleves
