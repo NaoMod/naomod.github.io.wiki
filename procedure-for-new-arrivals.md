@@ -9,8 +9,8 @@ let's get started.
       - Gerson: B222
       - Massimo: B229
       - Department Secretary (Catherine, Florence): B214
-      - INRIA Research Assistant (Anne-Claire): B212b
-      - Meeting room: B218, C114, A216
+      - Inria Research Assistant (Anne-Claire): B212b
+      - Meeting rooms: B218, C114, A216
       - Coffee/fridge/printer/mailbox room: B212a
       - Toilets: B235, A237, A109
 
@@ -85,9 +85,8 @@ let's get started.
 
 # Internet resources
 
-  - For all information first look into the NaoMod Wiki (here!)
-      - **TODO**: ask to the responsible of the Wiki to create an
-        account for you
+  - For all information first look into the NaoMod Wiki [there][wiki]
+      - **TODO**: ask the responsible of the Wiki to create an account for you
 
   - NaoMod Mailing List
       - atlanmod@imt-atlantique.fr
@@ -135,8 +134,8 @@ the gym (green). Here is a detail on the student buildings:
 ## From the airport
 
 Take the airport shuttle and get off at Commerce. You can buy the shuttle ticket
-directly on the bus. The ticket is around 7 euros and it lasts one hour (it
-should be enough time to arrive at EMN). At commerce take the tram line 1
+directly on the bus. The ticket is around 9 euros and it lasts one hour (it
+should be enough time to arrive at EMN). At Commerce take the tram line 1
 direction La Beaujoire to the terminus. Then take the bus 75 or C6 to Gachet and
 get off at La Chantrerie - Grandes Écoles, just opposite the Ecole des Mines.
 
@@ -191,3 +190,4 @@ by two bus lines during the day (75, C6) and one during the night (C).
 [redirecting-emails]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/redirecting-emails
 [proceedings-repository]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/proceedings-repository
 [practical-info-maison-des-eleves]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/practical-info-maison-des-eleves
+[wiki]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home
