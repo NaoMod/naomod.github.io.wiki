@@ -18,14 +18,8 @@ let's get started.
       - look at the page [Responsibilities][responsibilities]
 
   - Account
-      - **TODO**: If you stay more than one month ask the department
-        secretary to activate informatic account
-      - Once the account has been activated you have to choose two new
-        passwords: one "weak", for normal operations, and one "strong",
-        for the most delicate operations
-          - <http://x-sic.emn.fr/dir-admin/authlogin.php>
-          - for info:
-            <http://x-sic.emn.fr/docs/comptes-recherche/PersonnelComputerAccount.html>
+      - **TODO**: If you stay more than one month ask the department secretary
+        to create a school account
 
   - General information and help available (in French, requires your school account to be activated first) from <https://intranet.imt-atlantique.fr/assistance-support/informatique/didacticiels/>
 
