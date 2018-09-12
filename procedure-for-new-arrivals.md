@@ -186,7 +186,7 @@ by two bus lines during the day (75, C6) and one during the night (C).
   - **TODO**: Give your new address to the department secretary (to
     forward mails)
 
-[responsibilities]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/responsibilities
+[responsibilities]: Responsibilities
 [redirecting-emails]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/redirecting-emails
 [proceedings-repository]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/proceedings-repository
 [practical-info-maison-des-eleves]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/practical-info-maison-des-eleves
