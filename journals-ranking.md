@@ -1,4 +1,4 @@
-Two-year IF and ranking of the most important software journals and magazines: 
+2018 two-year IF and ranking of the most important software journals and magazines: 
 
 1. TSE,       3.33,  6 of 104
 2. CACM,      3.06,  9 of 104
