@@ -2,23 +2,23 @@
 | --------------------------------------- | ------------- |
 | **General**                             |               |
 | Responsibilities document               | Massimo       |
-| Meeting organization                    | Adel          |
+| Meeting organization                    | Jean-Claude   |
 | Arrival of new members                  | Massimo       |
 | LS2N / INRIA                            | Gerson        |
 | **Team information**                    |               |
 | Procedures                              | Massimo       |
-| Twitter                                 | Zheng         |
-| **Wiki**                                |               |
-| Wiki editorial board                    | Massimo, Hugo |
-| Wiki - Model Driven Reverse Engineering | Hugo          |
-| Wiki - Scalability in MDE               | Massimo       |
-| Wiki - Model-Driven Testing             | Jean-Marie    |
-| Wiki - Model Transformation             | Massimo       |
-| Wiki - Job Offerings                    | Gerson        |
-| Wiki - Projects                         | Hugo          |
-| Wiki - Tools                            | Gerson        |
-| Wiki - Team Members                     | Florent       |
-| Wiki - Admin                            | Florent       |
+| Twitter                                 | Thibault      |
+| **Website**                             |               |
+| Website editorial board                 | Massimo, Hugo |
+| Website - Reverse Engineering           | Hugo          |
+| Website - Scalability in MDE            | Massimo       |
+| Website - Model-Driven Testing          | Jean-Marie    |
+| Website - Model Transformation          | Massimo       |
+| Website - Job Offerings                 | Gerson        |
+| Website - Projects                      | Hugo          |
+| Website - Tools                         | Gerson        |
+| Website - Team Members                  | Florent       |
+| Website - Admin                         | Florent       |
 | **Resources**                           |               |
 | INRIA Gforge                            | Hugo          |
 | EMN SVN                                 | Massimo       |
@@ -29,5 +29,5 @@
 | Conferences calendar                    | Jean-Marie    |
 | Proceedings                             | Jean-Marie    |
 | Server AtlanModExp                      | Thibault      |
-| GitHub                                  | Imad          |
-| GitLab                                  | Imad          |
+| GitHub                                  | Joachim       |
+| GitLab                                  | Joachim       |
