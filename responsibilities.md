@@ -32,3 +32,4 @@
 | Server AtlanModExp                      | Thibault      |
 | GitHub                                  | Joachim       |
 | GitLab                                  | Joachim       |
+| Team wiki                               | VACANT        |
