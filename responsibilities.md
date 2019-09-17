@@ -19,6 +19,7 @@
 | Website - Tools                         | Gerson        |
 | Website - Team Members                  | Florent       |
 | Website - Admin                         | Florent       |
+| Website - Lowcomote                     | Jolan         |
 | **Resources**                           |               |
 | INRIA Gforge                            | Hugo          |
 | EMN SVN                                 | Massimo       |
