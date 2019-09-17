@@ -17,8 +17,8 @@
 | Website - Job Offerings                 | Gerson        |
 | Website - Projects                      | Hugo          |
 | Website - Tools                         | Gerson        |
-| Website - Team Members                  | Florent       |
-| Website - Admin                         | Florent       |
+| Website - Team Members                  | Jolan         |
+| Website - Admin                         | Jolan         |
 | Website - Lowcomote                     | Jolan         |
 | **Resources**                           |               |
 | INRIA Gforge                            | Hugo          |
