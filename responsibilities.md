@@ -2,7 +2,7 @@
 | --------------------------------------- | ------------- |
 | **General**                             |               |
 | Responsibilities document               | Massimo       |
-| Meeting organization                    | Joachim       |
+| Meeting organization                    | Erwan         |
 | Arrival of new members                  | Massimo       |
 | LS2N / INRIA                            | Gerson        |
 | **Team information**                    |               |
