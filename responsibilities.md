@@ -15,6 +15,7 @@
 | Website - Admin                         | Jolan         |
 | **Lowcomote**                           |               |
 | Website                                 | Jolan         |
+| Delegates                               | Jolan, Faezeh |
 | **Resources**                           |               |
 | INRIA Gforge                            | Hugo          |
 | EMN SVN                                 | Massimo       |
