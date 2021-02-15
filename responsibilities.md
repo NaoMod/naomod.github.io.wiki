@@ -7,7 +7,7 @@
 | LS2N / INRIA                            | Gerson        |
 | **Team information**                    |               |
 | Procedures                              | Massimo       |
-| Twitter                                 | Thibault      |
+| Twitter                                 | Faezeh        |
 | **Website**                             |               |
 | Website - Projects                      | Hugo          |
 | Website - Software                      | Gerson        |
@@ -25,7 +25,7 @@
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
 | Proceedings                             | Jean-Marie    |
-| Server AtlanModExp                      | Thibault      |
+| Server AtlanModExp                      | Mohammadreza  |
 | GitHub                                  | Joachim       |
 | GitLab                                  | Joachim       |
-| Team wiki                               | Faezeh        |
+| Team wiki                               | Joachim       |
