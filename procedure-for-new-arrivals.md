@@ -8,8 +8,7 @@ let's get started.
   - Department
       - Gerson: B222
       - Massimo: B229
-      - Department Secretary (Catherine, Florence): B214
-      - Inria Research Assistant (Anne-Claire): B212b
+      - Department Secretary (Catherine): B214
       - Meeting rooms: B218, C114, A216
       - Coffee/fridge/printer/mailbox room: B212a
       - Toilets: B235, A237, A109
