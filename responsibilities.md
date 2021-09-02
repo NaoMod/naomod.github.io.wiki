@@ -4,8 +4,7 @@
 | Responsibilities document               | Massimo       |
 | Meeting organization                    | Erwan         |
 | Arrival of new members                  | Massimo       |
-| LS2N / INRIA                            | Gerson        |
-| **Team information**                    |               |
+| LS2N                                    | Gerson        |
 | Procedures                              | Massimo       |
 | Twitter                                 | Faezeh        |
 | **Website**                             |               |
@@ -17,11 +16,8 @@
 | Website                                 | Jolan         |
 | Delegates                               | Jolan, Faezeh |
 | **Resources**                           |               |
-| INRIA Gforge                            | Hugo          |
-| EMN SVN                                 | Massimo       |
 | Mailing lists and team email addresses  | Hugo          |
 | Hardware                                | Hugo          |
-| Docatlanmod (shared drive)              | Hugo          |
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
 | Proceedings                             | Jean-Marie    |
