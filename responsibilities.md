@@ -16,6 +16,7 @@
 | Website                                 | Jolan         |
 | Delegates                               | Jolan, Faezeh |
 | **Resources**                           |               |
+| Fleep                                   | Massimo       |
 | Mailing lists and team email addresses  | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
