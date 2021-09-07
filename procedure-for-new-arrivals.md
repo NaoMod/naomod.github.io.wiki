@@ -19,7 +19,7 @@ let's get started.
   - Account
       - **TODO**: If you stay more than one month ask the department secretary
         to create a school account
-      - LS2N account: Contact Virginie Dupont (virginie<dot>dupont<at>ls2n<dot>fr) to get documents to join LS2N
+      - LS2N account: Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join LS2N
 
   - General information and help available (in French, requires your school account to be activated first) from <https://intranet.imt-atlantique.fr/assistance-support/informatique/didacticiels/>
 
