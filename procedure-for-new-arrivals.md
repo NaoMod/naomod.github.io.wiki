@@ -19,6 +19,7 @@ let's get started.
   - Account
       - **TODO**: If you stay more than one month ask the department secretary
         to create a school account
+      - LS2N account: Contact Virginie Dupont (virginie<dot>dupont<at>ls2n<dot>fr) to get documents to join LS2N
 
   - General information and help available (in French, requires your school account to be activated first) from <https://intranet.imt-atlantique.fr/assistance-support/informatique/didacticiels/>
 
@@ -27,11 +28,23 @@ let's get started.
         form:
           - name.surname@imt-atlantique.fr
       - You can manage the account from:
-          - <https://www.emn.fr/horde/imp/>
+          - ~~<https://www.emn.fr/horde/imp/>~~ (old web interface)
+          - <https://z.imt.fr/zimbra>
       - You can also activate a redirect towards another account: check
         out the [Redirecting\_e-mails][redirecting-emails]
         wiki page. In case you run into any trouble ask the department
         secretary.
+      - Configuration for mail client:
+          - Incoming (IMAP):
+            - Address: z.imt.fr
+            - Port: 993
+            - Login: your email address
+            - Password: your CAS password
+          - Outgoing (SMTP):
+            - Address: z.imt.fr
+            - Port: 587
+            - Login: your email address
+            - Password: your CAS password
 
   - Access card
       - **TODO**: Ask the department secretary for an access card
@@ -42,6 +55,8 @@ let's get started.
             main building
           - or you can use an automatic counter to recharge by credit
             card, in front of the restaurant
+          - or you can recharge it [online](https://www.e-chargement.com/R2c/IMTatlantique)
+              - use the long code behind your card (12 digits) and your name/surname (as written on your card) to log in
           - remember to ask the remaining money back when your contract
             is over
       - The card gives you access to the gym too
@@ -65,8 +80,9 @@ let's get started.
           - password: your EMN weak password
       - Eduroam
           - SSID: eduroam
-          - username: your eduroam username
-          - password: your eduroam password
+          - username: your CAS username
+          - password: your CAS password
+          - to use your IMT credentials in another university you must add `@imta.fr` after your CAS username (e.g. j21doe@imta.fr)
       - Guest wifi
           - SSID: invite
           - username: guest
@@ -77,6 +93,13 @@ let's get started.
           - Automatic configuration as network printer on *\\\\imprimantes*
           - If needed, more information on the printers:
             <https://intranet.imt-atlantique.fr/wp-content/uploads/2016/12/ConnexionImprimanteNantes.pdf.pdf>
+          - Manual setup on Linux with CUPS:
+              - go to <http://localhost:631> then administration and add a printer
+              - Complete the form with following informations: 
+                - URI: `socket://192.168.80.26`
+                - Name, Description and Location: whatever you want
+                - Brand: Ricoh
+                - Model: Ricoh PDF Printer
 
   - Snail mail
       - for personal mails you have to buy the stamp
@@ -113,6 +136,12 @@ let's get started.
 
   - EMN Human resources
       - <http://z-sg.emn.fr/rh/garbo/>
+
+  - IMT-Atlantique intranet
+      - <https://intranet.imt-atlantique.fr/>
+
+  - IMT-Atlantique Staff list
+      - <https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/>
 
   - ASPIR: Association for École des Mines Staff
       - <http://z-net.emn.fr/aspir/>
