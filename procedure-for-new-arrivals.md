@@ -104,6 +104,23 @@ let's get started.
   - Snail mail
       - for personal mails you have to buy the stamp
       - snail mail leaves every day at 16:00
+  
+  - Travel / Conferences
+      - Non permanent members: plan things with your supervisor 
+      - Plan things in advance:
+          - France: at least 2 weeks before departure
+          - International: at least 1 month before departure
+      - Send an email to sec-dapi`<at>`imt-atlantique`<dot>`fr and Gerson with the following template (in french):
+          - Date :
+          - Lieu :
+          - Objet de la mission :
+          - Nombre de personne(s) : Si plusieurs personnes font le même déplacement, grouper la mission en une demande.
+          - Trajets : Dans l'idéal, les horaires recherchés par le voyageur ou au moins, les contraintes.
+          - Réductions éventuelles / carte de fidélité :
+          - Imputation de la mission : Quel budget finance la mission ?
+          - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
+          - Si cours à remplacer, préciser le nom du remplaçant :
+      - For conferences, you must also detail services included in the price
 
 # Internet resources
 
