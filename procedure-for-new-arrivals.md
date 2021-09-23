@@ -57,6 +57,7 @@ let's get started.
             card, in front of the restaurant
           - or you can recharge it [online](https://www.e-chargement.com/R2c/IMTatlantique)
               - use the long code behind your card (12 digits) and your name/surname (as written on your card) to log in
+              - you can contact [Kaddour Fellah](https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/?s=&mruc=kaddour+fellah) if you have issues related to your restaurant account
           - remember to ask the remaining money back when your contract
             is over
       - The card gives you access to the gym too
