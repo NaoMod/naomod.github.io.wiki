@@ -6,7 +6,7 @@ let's get started.
 # Practical Information
 
   - Department
-      - Gerson: B222
+      - Gerson: B207
       - Massimo: B229
       - Department Secretary (Catherine): B214
       - Meeting rooms: B218, C114, A216
@@ -27,6 +27,8 @@ let's get started.
       - If you have the rights for an e-mail account it will be in the
         form:
           - name.surname@imt-atlantique.fr
+      - Additionally, an alias for this address will be created:
+          - name.surname@ls2n.fr
       - You can manage the account from:
           - ~~<https://www.emn.fr/horde/imp/>~~ (old web interface)
           - <https://z.imt.fr/zimbra>
