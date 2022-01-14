@@ -24,5 +24,5 @@
 | Proceedings                             | Jean-Marie    |
 | Server AtlanModExp                      | Mohammadreza  |
 | GitHub                                  | Joachim       |
-| GitLab                                  | Joachim       |
+| GitLab                                  | James         |
 | Team wiki                               | Joachim       |
