@@ -25,4 +25,4 @@
 | Server AtlanModExp                      | Mohammadreza  |
 | GitHub                                  | Joachim       |
 | GitLab                                  | James         |
-| Team wiki                               | Joachim       |
+| Team wiki                               | Théo          |
