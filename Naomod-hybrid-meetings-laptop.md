@@ -1,4 +1,4 @@
-An old reconfigured HP laptop is available to managing hybrid meetings. It can be used to connect to Zoom with the team's Jabra hardware (camera + microphone).
+An old reconfigured HP laptop is available to manage video and audio during hybrid meetings. In particular, it can be connected to Zoom with the team's Jabra hardware (camera + microphone).
 
 The laptop's system is configured in the following way:
 
