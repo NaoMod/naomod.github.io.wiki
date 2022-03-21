@@ -28,3 +28,4 @@ Go into system parameters, then disable/enable Wifi.
 
 - Make the execution of the "wide angle" script transparent, instead having this ugly persistent console
 - Switch the system to English instead of French
+- Check that bluetooth works well with the Jabras
