@@ -53,19 +53,24 @@ let's get started.
       - If you have the right to a personalized card, you will get an
         appointment for a photo
       - All the payments in the school are performed through the card
-          - you can charge the card asking the cafeteria staff in the
+          - you can charge the card by asking the cafeteria staff in the
             main building
           - or you can use an automatic counter to recharge by credit
             card, in front of the restaurant
           - or you can recharge it [online](https://www.e-chargement.com/R2c/IMTatlantique)
               - use the long code behind your card (12 digits) and your name/surname (as written on your card) to log in
               - you can contact [Kaddour Fellah](https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/?s=&mruc=kaddour+fellah) if you have issues related to your restaurant account
-          - remember to ask the remaining money back when your contract
+          - remember to ask for the remaining money back when your contract
             is over
       - The card gives you access to the gym too
+      - (Only for IMT exclusive contracts) If you need to access the FST buildings (11 and 34) using the same card, follow the process below:
+          - Send an email to Nathalie.Rigolage (Nathalie.Rigolage`<at>`univ-nantes`<dot>`fr) (in french) informing your current status at IMT and asking her to activate your badge to access LS2N facilities at FST.
+          - She will schedule a day to reach her at her office and activate it.
+              - 2 chemin de la Houssinière, Bureau : bâtiment 15, rdc, bureau I013
+          - If she is unreachable for any reason, you should follow the same procedure by sending the message to Christophe Rouault (christophe.rouault`<at>`univ-nantes`<dot>`fr)
 
   - Enter/exit
-      - Opening hours: monday - friday, 7:00 - 20:00
+      - Opening hours: Monday - Friday, 7:00 - 20:00
       - You can enter the building outside of the opening hours only if
         you have an access card with your photo on it
       - When you are inside the building you can stay as long as you
@@ -74,7 +79,7 @@ let's get started.
           - sometimes it is difficult to find the guard, since she moves
             around the building
               - the underground exit towards the parking is always open
-              - **TODO**: ask for indications for underground exit
+              - **TODO**: ask for indications for the underground exit
 
   - Wifi
       - Department wifi
@@ -89,7 +94,7 @@ let's get started.
       - Guest wifi
           - SSID: invite
           - username: guest
-          - ask for password to the help desk at the entrance
+          - ask for the password to the help desk at the entrance
 
   - Printer
       - MultiDAPI2 (192.168.80.26)
@@ -98,7 +103,7 @@ let's get started.
             <https://intranet.imt-atlantique.fr/wp-content/uploads/2016/12/ConnexionImprimanteNantes.pdf.pdf>
           - Manual setup on Linux with CUPS:
               - go to <http://localhost:631> then administration and add a printer
-              - Complete the form with following informations: 
+              - Complete the form with the following information: 
                 - URI: `socket://192.168.80.26`
                 - Name, Description and Location: whatever you want
                 - Brand: Ricoh
@@ -108,11 +113,11 @@ let's get started.
               - add the printer using the address 192.168.80.26
 
   - Snail mail
-      - for personal mails you have to buy the stamp
+      - for personal mails, you have to buy the stamp
       - snail mail leaves every day at 16:00
   
   - Travel / Conferences
-      - Non permanent members: plan things with your supervisor 
+      - Non-permanent members: plan things with your supervisor 
       - Plan things in advance:
           - France: at least 2 weeks before departure
           - International: at least 1 month before departure
