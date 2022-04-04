@@ -16,13 +16,13 @@
 | Website                                 | Jolan         |
 | Delegates                               | Jolan, Faezeh |
 | **Resources**                           |               |
-| Fleep                                   | Massimo       |
+| Fleep                                   | Erwan         |
 | Mailing lists and team email addresses  | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
 | Proceedings                             | Jean-Marie    |
 | Server AtlanModExp                      | Mohammadreza  |
-| GitHub                                  | Joachim       |
+| GitHub                                  | Gerson        |
 | GitLab                                  | James         |
 | Team wiki                               | Théo          |
