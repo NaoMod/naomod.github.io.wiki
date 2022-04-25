@@ -23,6 +23,6 @@
 | Conferences calendar                    | Jean-Marie    |
 | Proceedings                             | Jean-Marie    |
 | Server AtlanModExp                      | Mohammadreza  |
-| GitHub                                  | Gerson        |
+| GitHub                                  | James         |
 | GitLab                                  | James         |
 | Team wiki                               | Théo          |
