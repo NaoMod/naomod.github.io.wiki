@@ -14,7 +14,6 @@
 | Website - Admin                         | Jolan         |
 | **Lowcomote**                           |               |
 | Website                                 | Jolan         |
-| Delegates                               | Jolan, Faezeh |
 | **Resources**                           |               |
 | Fleep                                   | Erwan         |
 | Mailing lists and team email addresses  | Hugo          |
