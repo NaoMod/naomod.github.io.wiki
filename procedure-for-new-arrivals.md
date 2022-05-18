@@ -150,11 +150,8 @@ let's get started.
       - https://fleep.io
       - **TODO**: ask for an invite from another team member.
 
-  - AtlanMod GitHub
-      - <https://github.com/atlanmod>
-
-  - AtlanMod GitLab
-      - <https://git-atlanmod.mines-nantes.fr/>
+  - List of git servers
+      - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
 
   - EMN intranet
       - <http://le-mulot.emn.fr>
@@ -201,7 +198,7 @@ Take the north exit ; Take the tram line 1 direction La Beaujoire to the
 terminus. Then take the bus 75 or C6 to Gachet and get off at La Chantrerie -
 Grandes Écoles, just opposite the Ecole des Mines.
 
-On the bus you can buy single tickets, valid for 75 minutes. Other kinds of
+On the bus, you can buy single tickets, valid for 75 minutes. Other kinds of
 tickets can be bought on the automatic counters at every tram stop.
 
   - Here is the map of the bus/tram lines in Nantes:
@@ -218,17 +215,17 @@ by two bus lines during the day (75, C6) and one during the night (C).
 # Housing
 
   - Home electricity (EDF)
-      - Telephone for english speakers: 05 62 16 49 08
+      - Telephone for English speakers: 05 62 16 49 08
 
-  - If your accomodation is in Maison des Eleves
+  - If your accommodation is in Maison des Eleves
       - Look at the page [Maison des Eleves][practical-info-maison-des-eleves]
-        for more informations
+        for more information
       - **TODO**: get the registration letter from MDE, sign it and
         return it to MDE
           - the offices are at the back entrance of Maison des Eleves
-      - **TODO**: activate internet in the Maison des Eleves
+      - **TODO**: activate the internet in the Maison des Eleves
           - <http://www.emn.fr/cnxmde/index.php/cnxmde>
-          - There is a ethernet socket in your bedroom, close to the
+          - There is an ethernet socket in your bedroom, close to the
             telephone connector (an inverted T) - There is no wireless
             in your room
           - Ask for a cable to the hardware responsible ([see responsibilities][responsibilities])
@@ -236,9 +233,9 @@ by two bus lines during the day (75, C6) and one during the night (C).
 # At the departure
 
   - **TODO**: Give hardware to the hardware responsible ([see responsibilities][responsibilities])
-  - **TODO**: Give key to the department secretary
-  - **TODO**: Give card to the department secretary
-      - first take your money back from the cafeteria
+  - **TODO**: Give the key to the department secretary
+  - **TODO**: Give the card to the department secretary
+      - first, take your money back from the cafeteria
   - **TODO**: Give your new address to the department secretary (to
     forward mails)
 
