@@ -3,6 +3,7 @@
 | **General**                             |               |
 | Responsibilities document               | Massimo       |
 | Meeting organization                    | Erwan         |
+| IMT booking                             | Theo          |
 | Arrival of new members                  | Massimo       |
 | LS2N                                    | Gerson        |
 | Procedures                              | Massimo       |
