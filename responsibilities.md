@@ -20,7 +20,6 @@
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
-| Proceedings                             | Jean-Marie    |
 | Server AtlanModExp                      | Mohammadreza  |
 | GitHub                                  | James         |
 | GitLab                                  | James         |
