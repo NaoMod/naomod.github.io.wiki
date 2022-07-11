@@ -9,7 +9,6 @@
 | Procedures                              | Massimo       |
 | Twitter                                 | Faezeh        |
 | **Website**                             |               |
-| Website - Projects                      | Hugo          |
 | Website - Software                      | Gerson        |
 | Website - Team Members                  | Jolan         |
 | Website - Admin                         | Jolan         |
