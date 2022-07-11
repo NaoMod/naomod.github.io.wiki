@@ -21,5 +21,4 @@
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
 | GitHub                                  | James         |
-| GitLab                                  | James         |
 | Team wiki                               | Théo          |
