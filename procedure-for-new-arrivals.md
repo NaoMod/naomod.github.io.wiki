@@ -139,7 +139,7 @@ let's get started.
       - **TODO**: ask the responsible of the Wiki to create an account for you
 
   - NaoMod Mailing List
-      - atlanmod@imt-atlantique.fr
+      - ls2n-naomod@univ-nantes.fr
       - **TODO**: if you are a new member of the team ask the responsible for
         mailing lists ([see responsibilities][responsibilities]) to be added to
         the Mailing Lists (of the team, of the department, of the labs...)
