@@ -87,6 +87,7 @@ a|
 
 |May
 a|
+- STAF workshops
 a|
 - SLE (round 1)
 
@@ -94,6 +95,7 @@ a|
 a|
 a|
 - MODELS
+- STAF workshops
 
 |July
 a|
