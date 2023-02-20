@@ -9,19 +9,31 @@
 | June
 | October
 
+
+
 | ECMFA
 | European Conference on Modelling Foundations and Applications
 | MDE, SLE
 a| 
-
 - December (round 1), 
 - February (round 2)
-
 a| 
-
 - January (round 1), 
 - April (round 2)
-
 | July
+
+
+
+| SLE
+| International Conference on Software Language Engineering
+| SLE
+a| 
+- April (round 1), 
+- August (round 2)
+a| 
+- May (round 1), 
+- September (round 2)
+| October−December
+
 
 |===
