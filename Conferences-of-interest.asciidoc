@@ -49,6 +49,13 @@ a|
 - September (round 2)
 | October−December
 
+| ASE
+| International Conference on Automated Software Engineering
+| MDE, SLE
+| May
+| July
+| Octobre
+
 | ER
 | International Conference on Conceptual Modeling
 | MDE
