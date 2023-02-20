@@ -10,8 +10,8 @@
 | Twitter                                 | Faezeh        |
 | **Website**                             |               |
 | Website - Software                      | Gerson        |
-| Website - Team Members                  | Jolan         |
-| Website - Admin                         | Jolan         |
+| Website - Team Members                  | Matthew       |
+| Website - Admin                         | Matthew       |
 | **Lowcomote**                           |               |
 | Website                                 | Jolan         |
 | **Resources**                           |               |
