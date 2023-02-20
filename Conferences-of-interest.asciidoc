@@ -43,6 +43,13 @@ a|
 - September (round 2)
 | October−December
 
+| ER
+| International Conference on Conceptual Modeling
+| MDE
+| May
+| July
+| November
+
 |===
 
 == Deadlines per month
