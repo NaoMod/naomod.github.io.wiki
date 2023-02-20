@@ -54,6 +54,7 @@ a|
 |January
 a|
 a|
+- ECMFA (round 1)
 
 |February
 a|
@@ -69,14 +70,17 @@ a|
 - MODELS
 - SLE (round 1)
 a|
+- ECMFA (round 2)
 
 |May
 a|
 a|
+- SLE (round 1)
 
 |June
 a|
 a|
+- MODELS
 
 |July
 a|
@@ -87,10 +91,12 @@ a|
 a|
 - SLE (round 2)
 a|
+- MODELS Workshops
 
 |September
 a|
 a|
+- SLE (round 2)
 
 |October
 a|
