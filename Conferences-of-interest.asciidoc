@@ -103,14 +103,18 @@ a|
 a|
 - MODELS
 - SLE (round 1)
+- SEEA
 a|
 - ECMFA (round 2)
 
 |May
 a|
+- ASE
+- ER
 - STAF workshops
 a|
 - SLE (round 1)
+- SEEA
 
 |June
 a|
@@ -122,6 +126,8 @@ a|
 a|
 - MODELS Workshops
 a|
+- ASE
+- ER
 
 |August
 a|
@@ -136,6 +142,7 @@ a|
 
 |October
 a|
+- SAC
 a|
 
 |November
@@ -146,5 +153,6 @@ a|
 a|
 - ECMFA (round 1)
 a|
+- SAC
 
 |===
