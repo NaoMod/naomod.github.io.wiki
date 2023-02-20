@@ -50,7 +50,7 @@ a|
 
 | ASE
 | International Conference on Automated Software Engineering
-| MDE, SLE
+| SE, with MDE as an explicit topic
 | May
 | July
 | October
@@ -64,7 +64,7 @@ a|
 
 | SAC (SE track)
 | Symposium on Applied Computing (Software Engineering track)
-| MDE, SLE
+| SE in general
 | October
 | December
 | April
@@ -78,7 +78,7 @@ a|
 
 | FASE
 | International Conference on Fundamental Approaches to Software Engineering
-| SE − including MDE
+| SE, with MDE as an explicit topic
 | October
 | December
 | April
