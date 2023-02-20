@@ -30,6 +30,12 @@ a|
 - April (round 2)
 | July
 
+| STAF workshops
+| 
+| MDE and many things
+| May
+| June
+| July
 
 
 | SLE
