@@ -1,3 +1,31 @@
-= Conferences of interest
+[cols="1,1"]
+|===
+|Acronym
+|Title
+|Area
+|Submission period
+|Notification period
+|Conference period
 
-TODO
+| A
+|
+|
+|
+|
+|
+
+| B
+|
+|
+|
+|
+|
+
+| C
+|
+|
+|
+|
+|
+
+|===
