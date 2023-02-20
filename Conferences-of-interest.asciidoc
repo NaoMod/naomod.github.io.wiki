@@ -54,7 +54,7 @@ a|
 | MDE, SLE
 | May
 | July
-| Octobre
+| October
 
 | ER
 | International Conference on Conceptual Modeling
