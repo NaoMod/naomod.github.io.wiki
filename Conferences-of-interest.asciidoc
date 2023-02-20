@@ -37,6 +37,7 @@ a|
 - September (round 2)
 | October−December
 
+|===
 
 == Submission deadlines per month
 
