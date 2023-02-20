@@ -1,26 +1,19 @@
 [cols="1,1,1,1,1,1"]
 |===
-|Acronym|Title|Area|Submission period|Notification period|Conference period
+|Acronym|Title|Topics|Submission period|Notification period|Conference period
 
-| A
-|
-|
-|
-|
-|
+| MODELS
+| International Conference on Model-Driven Engineering Languages and Systems
+| MDE, SLE
+| April
+| June
+| October
 
-| B
-|
-|
-|
-|
-|
-
-| C
-|
-|
-|
-|
-|
+| ECMFA
+| European Conference on Modelling Foundations and Applications
+| MDE, SLE
+| December (round 1), February (round 2)
+| January (round 1), April (round 2)
+| July
 
 |===
