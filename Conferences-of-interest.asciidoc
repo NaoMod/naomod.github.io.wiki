@@ -45,40 +45,48 @@ a|
 
 |===
 
-== Submission deadlines per month
+== Deadlines per month
 
-[cols="1,1",stripes=even]
+[cols="1,1,1",stripes=even]
 |===
-|Month|Deadlines
+|Month|Submission deadlines|Notifications
 
 |January
 a|
-
+a|
 
 |February
 a|
 - ECMFA (round 2)
+a|
 
 |March
+a|
 a|
 
 |April
 a|
 - MODELS
 - SLE (round 1)
+a|
 
 |May
+a|
 a|
 
 |June
 a|
+a|
 
 |July
+a|
+- MODELS Workshops
 a|
 
 |August
 a|
 - SLE (round 2)
+a|
 
 |September
 a|
