@@ -1,11 +1,6 @@
 [cols="1,1,1,1,1,1"]
 |===
-|Acronym
-|Title
-|Area
-|Submission period
-|Notification period
-|Conference period
+|Acronym|Title|Area|Submission period|Notification period|Conference period
 
 | A
 |
