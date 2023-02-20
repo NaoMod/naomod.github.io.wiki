@@ -76,6 +76,13 @@ a|
 | May
 | September
 
+| FASE
+| International Conference on Fundamental Approaches to Software Engineering
+| SE − including MDE
+| October
+| December
+| April
+
 |===
 
 == Deadlines per month
@@ -84,19 +91,23 @@ a|
 |===
 |Month|Submission deadlines|Notifications
 
+
 |January
 a|
 a|
 - ECMFA (round 1)
+
 
 |February
 a|
 - ECMFA (round 2)
 a|
 
+
 |March
 a|
 a|
+
 
 |April
 a|
@@ -105,6 +116,7 @@ a|
 - SEEA
 a|
 - ECMFA (round 2)
+
 
 |May
 a|
@@ -115,11 +127,13 @@ a|
 - SLE (round 1)
 - SEEA
 
+
 |June
 a|
 a|
 - MODELS
 - STAF workshops
+
 
 |July
 a|
@@ -128,30 +142,38 @@ a|
 - ASE
 - ER
 
+
 |August
 a|
 - SLE (round 2)
 a|
 - MODELS Workshops
 
+
 |September
 a|
 a|
 - SLE (round 2)
 
+
 |October
 a|
 - SAC
+- FASE
 a|
+
 
 |November
 a|
 a|
+
 
 |December
 a|
 - ECMFA (round 1)
 a|
 - SAC
+- FASE
+
 
 |===
