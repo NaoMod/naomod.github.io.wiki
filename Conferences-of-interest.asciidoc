@@ -56,12 +56,19 @@ a|
 | July
 | November
 
-| SEAA (MDEML Track)
+| SEAA (MDEML track)
 | Euromicro Conference Series on Software Engineering and Advanced Applications (Model-Driven Engineering and Modeling Languages track)
 | MDE, SLE
 | April
 | May
 | September
+
+| SAC (SE track)
+| Symposium on Applied Computing
+| MDE, SLE
+| October
+| December
+| April
 
 |===
 
