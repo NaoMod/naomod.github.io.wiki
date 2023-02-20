@@ -64,7 +64,7 @@ a|
 | September
 
 | SAC (SE track)
-| Symposium on Applied Computing
+| Symposium on Applied Computing (Software Engineering track)
 | MDE, SLE
 | October
 | December
