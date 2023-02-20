@@ -1,3 +1,43 @@
+== Per conference
+
+[cols="1,1,1,1,1,1",stripes=even]
+|===
+|Acronym|Title|Topics|Submission period|Notification period|Conference period
+
+| MODELS
+| International Conference on Model-Driven Engineering Languages and Systems
+| MDE, SLE
+| April
+| June
+| October
+
+
+
+| ECMFA
+| European Conference on Modelling Foundations and Applications
+| MDE, SLE
+a| 
+- December (round 1), 
+- February (round 2)
+a| 
+- January (round 1), 
+- April (round 2)
+| July
+
+
+
+| SLE
+| International Conference on Software Language Engineering
+| SLE
+a| 
+- April (round 1), 
+- August (round 2)
+a| 
+- May (round 1), 
+- September (round 2)
+| October−December
+
+
 == Submission deadlines per month
 
 [cols="1,1",stripes=even]
