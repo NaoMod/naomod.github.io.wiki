@@ -1,4 +1,4 @@
-[cols="1,1,1,1,1,1"]
+[cols="1,1,1,1,1,1",stripes=even]
 |===
 |Acronym|Title|Topics|Submission period|Notification period|Conference period
 
@@ -12,8 +12,16 @@
 | ECMFA
 | European Conference on Modelling Foundations and Applications
 | MDE, SLE
-| December (round 1), February (round 2)
-| January (round 1), April (round 2)
+a| 
+
+- December (round 1), 
+- February (round 2)
+
+a| 
+
+- January (round 1), 
+- April (round 2)
+
 | July
 
 |===
