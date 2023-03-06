@@ -130,6 +130,7 @@ a|
 
 |June
 a|
+- SLE (round 2)
 a|
 - MODELS
 - STAF workshops
@@ -145,7 +146,6 @@ a|
 
 |August
 a|
-- SLE (round 2)
 a|
 - MODELS Workshops
 
