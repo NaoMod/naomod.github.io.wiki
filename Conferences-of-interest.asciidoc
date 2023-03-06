@@ -147,13 +147,14 @@ a|
 |August
 a|
 a|
+- SLE (round 2)
 - MODELS Workshops
 
 
 |September
 a|
 a|
-- SLE (round 2)
+
 
 
 |October
