@@ -42,10 +42,10 @@ a|
 | SLE
 a| 
 - April (round 1), 
-- August (round 2)
+- June (round 2)
 a| 
 - May (round 1), 
-- September (round 2)
+- August (round 2)
 | October−December
 
 | ASE
