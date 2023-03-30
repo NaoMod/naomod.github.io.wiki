@@ -4,6 +4,8 @@ The team logo is the name of the team written with the `Comforta` font in `#3c78
 
 We use two variants for light and dark backgrounds.
 
+_TODO: replace links below with actual pictures_
+
 ### Light backgrounds
 
 ![naomod logo for white background](https://naomod.github.io/TODO)
