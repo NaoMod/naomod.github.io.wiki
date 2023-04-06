@@ -1,6 +1,6 @@
 The internal communications within Naomod are managed using the [Matrix open protocol](https://matrix.org/).
 
-Compared to other solutions, one novel aspect of the Matrix protocol is that it is fully decentralized: there are many Matrix providers − called Matrix homeservers − available over the internet, and people using different homeservers can communicate together seemlessly − exactly the same as email, which allows someone using the @univ-nantes.fr email provider to communicate with someone using the @imt-atlantique.fr email provider.
+Compared to other solutions, one novel aspect of the Matrix protocol is that it is fully decentralized: there are many Matrix providers − called Matrix homeservers − available over the internet, and people using different homeservers can communicate together seemlessly − exactly the same as email, which allows someone using the `@univ-nantes.fr` email provider to communicate with someone using the `@imt-atlantique.fr` email provider.
 
 Since our employers (Nantes Université or IMT-A) do not provide Matrix homeservers for us to use, NaoMod members will each have to create an account on some existing Matrix homeserver available over the Internet. There is a large number of existing homeservers, from many different countries/organizations.
 
