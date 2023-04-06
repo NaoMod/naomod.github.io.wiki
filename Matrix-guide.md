@@ -1,5 +1,12 @@
 The internal communications within Naomod are managed using the [Matrix open protocol](https://matrix.org/).
 
+When you arrive in the team, please join the Naomod public Matrix room: [`#naomodpublic:tedomum.net`](https://matrix.to/#/#naomodpublic:tedomum.net). Say hi, and from there, one permanent member of NaoMod will add you to the private full NaoMod matrix space, and you will be able to join all our rooms.
+
+- **If you already have a Matrix account**, this should be easy for you.
+- **If you do not have a Matrix account**, read first the text below!
+
+---
+
 Compared to other instant messaging solutions (such as Slack, Discord or Mattermost), one novel aspect of the Matrix protocol is that it is fully decentralized: there are many Matrix providers — called Matrix _homeservers_ — available over the internet, and people using different homeservers can communicate together seemlessly — exactly the same as email, which allows someone using the `@univ-nantes.fr` email provider to communicate with someone using the `@imt-atlantique.fr` or `@gmail.com` email provider.
 
 Since our employers (Nantes Université or IMT-A) do not provide Matrix homeservers for us to use, NaoMod members will each have to create an account on some existing Matrix homeserver available over the Internet. There is a large number of existing homeservers, from many different countries/organizations.
@@ -12,5 +19,3 @@ For instance:
 Once you have chosen a Matrix homeserver, you need to use a Matrix client (playing the same role as an email client in the case of email). The "flagship" Matrix client is called [Element](https://element.io/), and is available in several flavors (web, desktop, mobile). We are all using Element among permanent members currently, but you can look at [this page if you are curious about other alternative matrix clients]( https://matrix.org/clients/)
 
 For example, you can start Element in a web browser by going at [this address](https://app.element.io/). Then, when you sign in or when you create an account, you have to specify the Matrix homeserver you are using (same as typing the IMAP server of your email provider in an email client). For example if using the "matrix.org" homeserver, you can type `https://matrix.org/`, or if you are using TeDomum, you can type `https://tedomum.net/`.
-
-Once you are online, please join the public Matrix room whose ID is: [#naomodpublic:tedomum.net](https://matrix.to/#/#naomodpublic:tedomum.net). Say hi, and from there, one permanent member of NaoMod will add you to the private full NaoMod matrix space, and you will be able to join all our rooms.
