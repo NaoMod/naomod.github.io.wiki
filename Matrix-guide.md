@@ -5,7 +5,7 @@ Compared to other instant messaging solutions (such as Slack, Discord or Matterm
 Since our employers (Nantes Université or IMT-A) do not provide Matrix homeservers for us to use, NaoMod members will each have to create an account on some existing Matrix homeserver available over the Internet. There is a large number of existing homeservers, from many different countries/organizations.
 
 For instance:
-- The biggest Matrix homeserver is the one hosted by the Matrix foundation, and is simply named "matrix.org". It works well, even though it is currently a little overloaded with people. You can use it if you don't want to think too much about it, it should work fine.
+- The biggest Matrix homeserver is the one hosted by the Matrix foundation, and is simply named **matrix.org**. It works well, even though it is currently a little overloaded with people. You can use it if you don't want to think too much about it, it should work fine.
 - Among permanent members, most of us chose to use the Matrix homeserver of [TeDomum](https://tedomum.net/), a French non-profit. If you wish to do the same, you have to first [create an account on their SSO](https://auth.tedomum.net/).
 - You can also pick any homeserver you prefer, see for instance [this list](https://joinmatrix.org/servers/).
 
