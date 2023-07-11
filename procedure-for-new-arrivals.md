@@ -30,7 +30,6 @@ let's get started.
       - Additionally, an alias for this address will be created:
           - name.surname@ls2n.fr
       - You can manage the account from:
-          - ~~<https://www.emn.fr/horde/imp/>~~ (old web interface)
           - <https://z.imt.fr/zimbra>
       - You can also activate a redirect towards another account: check
         out the [Redirecting\_e-mails][redirecting-emails]
@@ -82,15 +81,15 @@ let's get started.
               - **TODO**: ask for indications for the underground exit
 
   - Wifi
-      - Department wifi
-          - SSID: emn05 (hidden)
-          - username: your EMN username
-          - password: your EMN weak password
       - Eduroam
           - SSID: eduroam
           - username: your CAS username
           - password: your CAS password
           - to use your IMT credentials in another university you must add `@imta.fr` after your CAS username (e.g. j21doe@imta.fr)
+      - Department wifi - To be discontinued soon prefer eduroam
+          - SSID: emn05 (hidden)
+          - username: your EMN username
+          - password: your EMN weak password
       - Guest wifi
           - SSID: invite
           - username: guest
@@ -146,21 +145,12 @@ let's get started.
       - **TODO**: send to the mailing list of the team an e-mail with your
         contacts: e-mail address for official communication, etc..
 
-  - NaoMod Instant messages (Fleep)
-      - https://fleep.io
+  - NaoMod Instant messages (Matrix)
+      - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
       - **TODO**: ask for an invite from another team member.
 
   - List of git servers
       - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
-
-  - EMN intranet
-      - <http://le-mulot.emn.fr>
-
-  - EMN Staff list
-      - <http://z-sic.emn.fr/dir-admin/pub-search/>
-
-  - EMN Human resources
-      - <http://z-sg.emn.fr/rh/garbo/>
 
   - IMT-Atlantique intranet
       - <https://intranet.imt-atlantique.fr/>
