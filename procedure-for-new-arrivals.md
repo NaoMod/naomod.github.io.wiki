@@ -109,7 +109,7 @@ let's get started.
                 - Model: Ricoh PDF Printer
           - Manual setup on macOS: 
               - download these drivers: http://support.ricoh.com/bb/html/dr_ut_e/re2/model/mpc3004ex/mpc3004ex.htm?lang=fr
-              - add the printer using the address 192.168.80.26
+              - add the printer using the address 192.168.80.26 and the protocol LDP (update July 2023)
 
   - Snail mail
       - for personal mails, you have to buy the stamp
