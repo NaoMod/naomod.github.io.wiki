@@ -1,5 +1,12 @@
 TODO : 
 
+Schedule of rooms : 
+
+- HTML : https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html
+- ICS : http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics
+
+Informations : 
+
 - Date (each monday)
 - Location (IMT or FST)
 - Program : weekly seminar + flash meeting
