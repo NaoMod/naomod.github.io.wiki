@@ -27,3 +27,8 @@ Keeping track:
 - List of seminars on the website (+ ics file)
 - Team calendar (Google), with locations and/o
 - Team meetings matrix room
+
+To join with an videoconferencing device:
+
+- Call `213.244.140.110` (which is the Zoom server in Germany)
+- Enter meeting ID and password
