@@ -1,4 +1,7 @@
-TODO : 
+To join with an videoconferencing device:
+
+- Call `213.244.140.110` (which is the Zoom server in Germany)
+- Enter meeting ID and password 
 
 Schedule of rooms : 
 
@@ -14,9 +17,9 @@ Informations :
   - Weekly seminar : 30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
   - Flash meeting : announcements, then each member either pass or briefly share news/interesting stuff using one picture
 
-Specific rule : if no seminar, we directly start the meeting at 10am
+Specific rule : if no seminar, we directly start the meeting at 9:30am
 
-Mention remote participation somewhere
+TODOs :
 
 For each location :
 - When (IMT by default, FST otherwise)
@@ -27,8 +30,3 @@ Keeping track:
 - List of seminars on the website (+ ics file)
 - Team calendar (Google), with locations and/o
 - Team meetings matrix room
-
-To join with an videoconferencing device:
-
-- Call `213.244.140.110` (which is the Zoom server in Germany)
-- Enter meeting ID and password
