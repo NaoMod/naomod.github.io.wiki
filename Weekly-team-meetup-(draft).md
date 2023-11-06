@@ -1,14 +1,8 @@
-To join with an videoconferencing device:
+= Weekly team meetup
 
-- Call `213.244.140.110` (which is the Zoom server in Germany)
-- Enter meeting ID and password 
+== Description
 
-Schedule of rooms : 
-
-- HTML : https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html
-- ICS : http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics
-
-Informations : 
+=== Schedule and location(s)
 
 - Date (each monday)
 - Location (IMT or FST)
@@ -19,14 +13,38 @@ Informations :
 
 Specific rule : if no seminar, we directly start the meeting at 9:30am
 
-TODOs :
 
 For each location :
 - When (IMT by default, FST otherwise)
 - Where to sit/work
 - Where to have lunch together (and how to get access)
 
-Keeping track:
+
+=== Remote participation
+
+To join with an videoconferencing device:
+
+- Call `213.244.140.110` (which is the Zoom server in Germany)
+- Enter meeting ID and password 
+
+=== Keeping track
+
 - List of seminars on the website (+ ics file)
 - Team calendar (Google), with locations and/o
 - Team meetings matrix room
+
+Schedule of rooms : 
+
+- HTML : https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html
+- ICS : http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics
+
+
+== Format
+
+=== Weekly seminar
+
+TODO
+
+=== Flash meeting
+
+TODO
