@@ -40,10 +40,10 @@ The schedule of planned seminars is available [on this page](https://naomod.gith
 The talk should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
 
 - **Digital twins**
-- **Machine Learning**, more precisely:
+- **Machine Learning**, more precisely one of:
   - Machine Learning for Software Engineering
   - Software Engineering for Machine Learning
-- **Sustainability**, more precisely:
+- **Sustainability**, more precisely one of:
   - Sustainability for/of Software Engineering
   - Software Engineering for Sustainability
 
