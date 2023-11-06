@@ -4,7 +4,7 @@
 
 The Naomod research group meets each week during a couple of hours to share research ideas, news, and results.
 
-### Schedule and location(s)
+### Schedule and location
 
 - **Date**: every Monday at 9:30am
 - **Location**: a booked meeting room at IMT-A, as given by this calendar:
