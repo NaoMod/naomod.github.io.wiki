@@ -49,7 +49,7 @@ The talk should summarize/explain/comment one existing research paper fitting in
 
 If judged relevant and/or useful, the rule above can be ignored and the talk can be about ongoing research work, research ideas, or can be a rehearsal of an upcoming important presentation.
 
-Before your talk, please send to Erwan the following information:
+Before your talk, please send Erwan the following information:
 
 - Title of the talk (or title of the paper if relevant)
 - Authors of the paper (if relevant)
