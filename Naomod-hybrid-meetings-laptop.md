@@ -11,8 +11,6 @@ The laptop's system is configured in the following way:
 - Interesting installed applications are:
   - **Firefox**, which has two bookmarked pages: the team zoom meeting join link, and the permanents zoom meeting join link
   - **Zoom**, which is not configured with any account
-  - **Ferdi**, which is connected to **Fleep** using a dedicated account called _naomodfleep_ (whose email address is an alias of Erwan's LS2N address: `erwan.bousse+naomodfleep@ls2n.fr`)
-
 
 ## Common problems and solutions
 
