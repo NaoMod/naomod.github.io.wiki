@@ -35,15 +35,17 @@ It is possible to participate remotely to a meetup using Zoom.
 
 Each weekly seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
-**The talk should summarize/explain/comment one existing research paper fitting in one of a set of fixed themes.**
+The talk should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
 
-**Currently selected themes (as of 06/11/2023):**
+- **Digital twins**
+- **Machine Learning**, more precisely:
+  - Machine Learning for Software Engineering
+  - Software Engineering for Machine Learning
+- **Sustainability**, more precisely:
+  - Sustainability for/of Software Engineering
+  - Software Engineering for Sustainability
 
-- IA
-- Digital twins
-- Sustainability
-
-_Note: Of course, if the weekly seminar is dedicated to an invited speaker, the rules above to not apply._
+_Note: of course, if the weekly seminar is dedicated to an invited speaker, the rules above to not apply._
 
 ### Flash meeting
 
