@@ -23,13 +23,22 @@ It is possible to participate remotely to a meetup using Zoom.
 
 1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room.
 2. If you are in the physical meeting room, and someone wishes to join remotely:
-  - Either the room has a visio system available, and you can call `213.244.140.110` (which is the Zoom server in Germany)
+  - Either the room has a visio system, and you can call `213.244.140.110` (which is the Zoom server in Germany)
   - Or the room has no visio system, in which case use the [dedicated laptop](https://github.com/NaoMod/naomod.github.io/wiki/Naomod-hybrid-meetings-laptop) and Jabra hardware
 
-To join with an videoconferencing device:
 
-- Call `213.244.140.110` (which is the Zoom server in Germany)
-- Enter meeting ID and password 
+
+
+## Format
+
+### Weekly seminar
+
+30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
+
+### Flash meeting
+
+announcements, then each member either pass or briefly share news/interesting stuff using one picture
+
 
 ### Keeping track
 
@@ -39,22 +48,3 @@ To join with an videoconferencing device:
 
 Schedule of rooms : 
 
-
-
-
-## Format
-
-
- weekly seminar + flash meeting
-- Format : 
-  - Weekly seminar : 30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
-  - Flash meeting : announcements, then each member either pass or briefly share news/interesting stuff using one picture
-
-
-### Weekly seminar
-
-TODO
-
-### Flash meeting
-
-TODO
