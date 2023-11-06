@@ -60,14 +60,4 @@ _Note: of course, if the weekly seminar is dedicated to an invited speaker, all 
 
 ### Flash meeting
 
-announcements, then each member either pass or briefly share news/interesting stuff using one picture
-
-
-### Keeping track
-
-- List of seminars on the website (+ ics file)
-- Team calendar (Google), with locations and/o
-- Team meetings matrix room
-
-Schedule of rooms : 
-
+Upcoming.
