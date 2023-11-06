@@ -21,7 +21,7 @@ _Note: whatever happens, the meetup starts at 9:30am (eg. if no seminar is plann
 
 It is possible to participate remotely to a meetup using Zoom.
 
-1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room.
+1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room, then use the URL in said Matrix room to join with Zoom.
 2. If you are in the physical meeting room, and someone wishes to join remotely:
   - Either the room has a visio system, and you can call `213.244.140.110` (which is the Zoom server in Germany)
   - Or the room has no visio system, in which case use the [dedicated laptop](https://github.com/NaoMod/naomod.github.io/wiki/Naomod-hybrid-meetings-laptop) and Jabra hardware
