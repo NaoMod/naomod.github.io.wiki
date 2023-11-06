@@ -33,9 +33,7 @@ It is possible to participate remotely to a meetup using Zoom.
 
 ### Weekly seminar
 
-Each weekly seminar consists of a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
-
-_Note: it may happen that the talk is given by an invited speaker, in which case the rules below to not apply._
+Each weekly seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
 **The talk should summarize/explain/comment one existing research paper fitting in one of a set of fixed themes.**
 
@@ -44,6 +42,8 @@ _Note: it may happen that the talk is given by an invited speaker, in which case
 - IA
 - Digital twins
 - Sustainability
+
+_Note: Of course, if the weekly seminar is dedicated to an invited speaker, the rules above to not apply._
 
 ### Flash meeting
 
