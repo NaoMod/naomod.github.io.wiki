@@ -33,15 +33,11 @@ It is possible to participate remotely to a meetup using Zoom.
 
 ### Weekly seminar
 
-The weekly seminar is a talk given by one member of the team (most of the time) to the rest of the team.
+Each weekly seminar consists of a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
-A talk should be about one existing research paper fitting in one the currently selected themes.
+_Note: it may happen that the talk is given by an invited speaker, in which case the rules below to not apply._
 
-I relevant, …
-
-
-
-30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
+**The talk should summarize/explain/comment one existing research paper fitting in one of a set of fixed themes.**
 
 **Currently selected themes (as of 06/11/2023):**
 
