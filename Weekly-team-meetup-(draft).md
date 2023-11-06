@@ -2,25 +2,24 @@
 
 ## Description
 
+The Naomod research group meets each week during a couple of hours to share research ideas, news, and results.
+
 ### Schedule and location(s)
 
-- Date (each monday)
-- Location (IMT or FST)
-- Program : weekly seminar + flash meeting
-- Format : 
-  - Weekly seminar : 30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
-  - Flash meeting : announcements, then each member either pass or briefly share news/interesting stuff using one picture
+- **Date**: every Monday at 9:30am
+- **Location**: a booked meeting room at IMT-A, as given by this calendar:
+  - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
+  - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
+- **Program** :
+  - Weekly seminar (30 minutes slot)
+  - Flash meeting (30 minutes slot)
+  - Permanent members meeting (30 minutes slot)
 
-Specific rule : if no seminar, we directly start the meeting at 9:30am
-
-
-For each location :
-- When (IMT by default, FST otherwise)
-- Where to sit/work
-- Where to have lunch together (and how to get access)
-
+_Note: whatever happens, the meetup starts at 9:30am (eg. if no seminar is planned, the flash meeting starts earlier)_
 
 ### Remote participation
+
+
 
 To join with an videoconferencing device:
 
@@ -35,11 +34,17 @@ To join with an videoconferencing device:
 
 Schedule of rooms : 
 
-- HTML : https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html
-- ICS : http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics
+
 
 
 ## Format
+
+
+ weekly seminar + flash meeting
+- Format : 
+  - Weekly seminar : 30 minutes slot, one presentation of one paper (if possible) OR current work (if important/relevant)
+  - Flash meeting : announcements, then each member either pass or briefly share news/interesting stuff using one picture
+
 
 ### Weekly seminar
 
