@@ -35,6 +35,8 @@ It is possible to participate remotely to a meetup using Zoom.
 
 Each weekly seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
+The schedule of planned seminars is available [on this page](https://naomod.github.io/seminars).
+
 The talk should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
 
 - **Digital twins**
@@ -45,7 +47,16 @@ The talk should summarize/explain/comment one existing research paper fitting in
   - Sustainability for/of Software Engineering
   - Software Engineering for Sustainability
 
-_Note: of course, if the weekly seminar is dedicated to an invited speaker, the rules above to not apply._
+If judged relevant and/or useful, the rule above can be ignored and the talk can be about ongoing research work, research ideas, or can be a rehearsal of an upcoming important presentation.
+
+One week before your talk, please send to Erwan the following information:
+
+- Title of the talk (or title of the paper if relevant)
+- Authors of the paper (if relevant)
+- Link to the paper (if relevant)
+- Venue/journal where the paper was or will be published (if relevant)
+
+_Note: of course, if the weekly seminar is dedicated to an invited speaker, all rules above to not apply._
 
 ### Flash meeting
 
