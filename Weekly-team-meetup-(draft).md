@@ -10,7 +10,7 @@ The Naomod research group meets each week during a couple of hours to share rese
 - **Location**: a booked meeting room at IMT-A, as given by this calendar:
   - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
   - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
-- **Program** :
+- **Program (in this order)** :
   - Weekly seminar (30 minutes slot)
   - Flash meeting (30 minutes slot)
   - Permanent members meeting (30 minutes slot)
