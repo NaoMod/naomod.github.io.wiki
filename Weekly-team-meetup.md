@@ -33,7 +33,7 @@ It is possible to participate remotely to a meetup using Zoom.
 
 ### Weekly seminar
 
-Each weekly seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
+Each Weekly Seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
 The schedule of planned seminars is available [on this page](https://naomod.github.io/seminars).
 
@@ -58,6 +58,22 @@ Before your talk, please send Erwan the following information:
 
 _Note: of course, if the weekly seminar is dedicated to an invited speaker, all rules above to not apply._
 
+
 ### Flash meeting
 
-Upcoming.
+
+Each Flash Meeting is a 30 minutes slot where each member of the team shares some piece of information or knowledge with the rest of the team. Typically, the shared piece can be related to work recently accomplished, or an interesting fact learned, or news about oneself. The idea is to trigger small discussions that are fun and stimulating.
+
+A flash talk should last around one minute, and **must mandatorily rely on minimalistic visual support in the form of *one single picture***.
+
+**Before the Flash Meeting** (at least 15 minutes before it startts, and if possible on Friday before the meetup) : 
+
+- **Find or create a picture fitting for sharing with others**, and which illustrates well what you will share. It can be a screenshot of a paper you are reading/writing, or of code you are writing, or of a tool you discovered, or of a website related to some information you would like to share. Or if you feel creative, you can produce/draw a picture, either with research ideas, or to express your current mood, or to explain what you are currently trying to accomplish… or even a mixture of all of that! Whatever you feel comfortable with.
+- **Share your picture in the dedicated thread in the matrix conversation _Flash meeting preparation_**. This conversation will contain one message per future Flash Meeting. To share your picture, first open this conversation and find the message corresponding to the next Flash Meeting. Then do _Answer in thread_ for this message, which should open a side view with a "sub-discussion" (ie. a thread). In this thread, upload your single picture (`.png` or `.jpg` formats allowed, `.pdf` *not allowed*).
+
+**During the Flash Meeting** :
+
+- **The Flash Meeting host shares his/her laptop display with the assembly**. If this is a hybrid meeting (which is very frequent nowadays), the host should share screen in the Zoom meeting for everyone to see.
+- **One by one, each participant will be asked to speak**. When this happens, the host will be responsible for showing the participant's single picture on screen during his/her flash talk.
+
+*Additional rule: it is forbidden to state "I don't have much/interestnig to share" at the start of a flash talk!*
