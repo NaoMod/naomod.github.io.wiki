@@ -66,7 +66,7 @@ _Note: of course, if the weekly seminar is dedicated to an invited speaker, all 
 
 A flash talk should last around one minute, and **must mandatorily rely on minimalistic visual support in the form of *one single picture*** (this is the "Show" part).
 
-**Before the "Show and Tell"** (at least 15 minutes before it starts, and if possible on Friday before the meetup) : 
+**Before the "Show and Tell"** : 
 
 - **Find or create a picture fitting for sharing with others**, and which illustrates well what you will share. It can be a screenshot of a paper you are reading/writing, or of code you are writing, or of a tool you discovered, or of a website related to some information you would like to share. Or if you feel creative, you can produce/draw a picture, either with research ideas, or to express your current mood, or to explain what you are currently trying to accomplish… or even a mixture of all of that! Whatever you feel comfortable with.
 - **Share your picture in the dedicated thread in the matrix conversation _"Show and Tell"_**. This conversation will contain one message per future "Show and Tell". To share your picture, first open this conversation and find the message corresponding to the next "Show and Tell". Then do _Answer in thread_ for this message, which should open a side view with a "sub-discussion" (ie. a thread). In this thread, upload your single picture (`.png` or `.jpg` formats allowed, `.pdf` *not allowed*).
