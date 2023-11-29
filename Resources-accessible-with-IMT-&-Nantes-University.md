@@ -43,6 +43,9 @@ IMT offers VPN access, go [here](https://vpn-44.imt-atlantique.fr) to get the cl
 
 There are several proxies available depending on your need. This [page](https://intranet.imt-atlantique.fr/catalogue-disi/proxy-3/) summarizes what proxy you need to use.
 
+### Github products
+
+(Only for PhD students). With institutional e-mail and a certificate, you can subscribe to the "[GitHub Student Developer Pack](https://education.github.com/pack)," which gives you access to a set of products from Github and partners.
 
 # Nantes University
 
