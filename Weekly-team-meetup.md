@@ -11,9 +11,9 @@ The Naomod research group meets each week during a couple of hours to share rese
   - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
   - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
 - **Program (in this order)** :
-  - Weekly seminar (30 minutes slot − ~15 minutes for the talk, ~15 minutes for discussions)
-  - "Show and Tell" (30 minutes slot)
-  - Permanent members meeting (30 minutes slot)
+  - Weekly seminar: 30 minutes slot (~15 minutes for the talk, ~15 minutes for discussions)
+  - "Show and Tell": 30 minutes slot
+  - Permanent members meeting: 30 minutes slot
 
 _Note: whatever happens, the meetup starts at 9:30am (eg. if no seminar is planned, the "Show and Tell" starts earlier)_
 
