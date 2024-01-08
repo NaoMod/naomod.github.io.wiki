@@ -1,4 +1,4 @@
-== Per conference
+== By conference
 
 [cols="1,1,1,1,1,1",stripes=even]
 |===
@@ -85,7 +85,9 @@ a|
 
 |===
 
-== Deadlines per month
+== By deadline
+
+https://madhunimmo.github.io/plse-deadlines[PLSE Conference Deadlines]
 
 [cols="1,1,1",stripes=even]
 |===
