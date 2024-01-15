@@ -3,7 +3,7 @@ These are some of the most interesting resources to learn about prompt engineeri
 1. To start with PE:
     1. [OpenAI guide for PE](https://platform.openai.com/docs/guides/prompt-engineering/six-strategies-for-getting-better-results)
         Although the OpenAI/ChatGPT is not the only LLM, it's indeed the most used one, and their tips should work for all other tools, too.
-    2. [Learn Prompting](https://learnprompting.org/)(https://learnprompting.org)
+    2. [Learn Prompting](https://learnprompting.org/docs/intro)
         Course-like website that expands the previous guide in a more profound way, explaining in detail how to construct a prompt.
 
 2. PE techniques
