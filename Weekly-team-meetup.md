@@ -29,15 +29,37 @@ It is possible to participate remotely to a meetup using Zoom.
 
 
 
-## Format
-
-### Weekly seminar
+## Weekly seminar
 
 Each Weekly Seminar is a 30 minutes slot where a talk is given by one member of the team to the rest of the team.
 
 The schedule of planned seminars is available [on this page](https://naomod.github.io/seminars).
 
-The talk should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
+We alternate by period between two main seminar types: the *paper of the week* and the *tool of the week* − see next sections for details on each type.
+
+Before your talk, please send Erwan the following information:
+
+- Title of the talk (such as the title of the paper and/or tool)
+- Authors of the paper and/or tool (if relevant)
+- Link to the paper and/or tool (if relevant)
+- Venue/journal where the paper was or will be published (if relevant)
+
+_Note: of course, if the weekly seminar is dedicated to an invited speaker, constraints listed in this document do not apply._
+
+
+### Tool of the week (_starting on 27/05/2024_)
+
+A _tool of the week_ presentation should present a tool of any kind, such as (but not limited to):
+
+- a prototype presented in a research paper,
+- a tool to help with everyday research or teaching work,
+- an interesting software engineering tool, language, or library.
+
+In addition to any material he/she may require to present (the website of the tool, the paper of the tool, self-made slides, etc), the presenter *must* give a prepared live demo/tutorial showcasing the tool.
+
+### Paper of the week (_from 06/11/2023 to 13/05/2024_)
+
+A _paper of the week_ presentation should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
 
 - **Digital twins**
 - **Machine Learning**, more precisely one of:
@@ -49,17 +71,9 @@ The talk should summarize/explain/comment one existing research paper fitting in
 
 If judged relevant and/or useful, the rule above can be ignored and the talk can be about ongoing research work, research ideas, or can be a rehearsal of an upcoming important presentation.
 
-Before your talk, please send Erwan the following information:
-
-- Title of the talk (or title of the paper if relevant)
-- Authors of the paper (if relevant)
-- Link to the paper (if relevant)
-- Venue/journal where the paper was or will be published (if relevant)
-
-_Note: of course, if the weekly seminar is dedicated to an invited speaker, all rules above to not apply._
 
 
-### "Show and Tell"
+## "Show and Tell"
 
 
 "Show and Tell" is a 30 minutes slot where each member of the team does a flash talk to share some piece of information or knowledge with the rest of the team. The shared piece can typically be related to recent or in progress work, or to an interesting fact learned, or to news about oneself. The idea is to trigger small discussions that are fun and stimulating.
