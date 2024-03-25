@@ -51,8 +51,9 @@ _Note: of course, if the weekly seminar is dedicated to an invited speaker, cons
 
 A _tool of the week_ presentation should present a tool of any kind, such as (but not limited to):
 
-- a prototype presented in a research paper,
-- a tool to help with everyday research or teaching work,
+- a tool you developed,
+- a prototype presented in a research paper that you read,
+- a tool you use or discovered to help with everyday research or teaching work,
 - an interesting software engineering tool, language, or library.
 
 In addition to any material he/she may require to present (the website of the tool, the paper of the tool, self-made slides, etc), the presenter *must* give a prepared live demo/tutorial showcasing the tool.
