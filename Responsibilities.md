@@ -7,15 +7,13 @@
 | Arrival of new members                  | Massimo       |
 | LS2N                                    | Gerson        |
 | Procedures                              | Massimo       |
-| Twitter                                 | Faezeh        |
+| X                                       | Hugo          |
 | **Website**                             |               |
 | Website - Software                      | Gerson        |
 | Website - Team Members                  | Matthew       |
 | Website - Admin                         | Matthew       |
-| **Lowcomote**                           |               |
-| Website                                 | Jolan         |
 | **Resources**                           |               |
-| Fleep                                   | Erwan         |
+| Matrix                                  | Erwan         |
 | Mailing lists and team email addresses  | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
