@@ -3,11 +3,34 @@
 ## Description
 
 The Naomod research group meets each week during a couple of hours to share research ideas, news, and results.
+We usually also spend the day together (same working area, shared lunch, etc.) to foster discussions and exchanges.
 
-### Schedule and location
+### Locations
+
+The weekly meetup takes place either at the IMT-A or at the FST.
+
+#### IMT-A
+
+- **Address**: 4, rue Alfred Kastler − La Chantrerie, Nantes
+- **Lunch**: at the IMT-A restaurant
+- **Available working areas**: Most of the team members have assigned offices. 
+If someone with an assigned office is absent, his/her spot can be used for the day by someone without an assigned office − _do not hesitate to ask the team on Matrix._
+
+
+
+#### Faculté des sciences et techniques (FST)
+
+- **Address**: Campus Lombarderie, Building 34, 2 Chemin de la Houssinière, Nantes
+- **Lunch**: at the CROUS Lombarderie campus restaurant
+- **Available working areas**: 
+  - Naomod offices, where there are both _assigned_ spots (currently, 4), and _free-to-use_ spots (currently, 3).
+  - Shared coworking offices of the laboratory − if not currently full or used for internships/visitors.
+
+
+### Schedule and organization
 
 - **Date**: every Monday at 9:30am
-- **Location**: a booked meeting room at IMT-A, as given by this calendar:
+- **Location**: a booked meeting room, as given by this calendar:
   - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
   - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
 - **Program (in this order)** :
@@ -24,7 +47,7 @@ It is possible to participate remotely to a meetup using Zoom.
 1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room, then use the URL in said Matrix room to join with Zoom.
 2. If you are in the physical meeting room, and someone wishes to join remotely:
     - Either the room has a visio system, and you can call `213.244.140.110` (which is the Zoom server in Germany)
-    - Or the room has no visio system, in which case use the [dedicated laptop](https://github.com/NaoMod/naomod.github.io/wiki/Naomod-hybrid-meetings-laptop) and Jabra hardware
+    - Or the room has no visio system, in which case use the [dedicated laptop](https://github.com/NaoMod/naomod.github.io/wiki/Naomod-hybrid-meetings-laptop) and Jabra hardware (IMT-A only) 
 
 
 
