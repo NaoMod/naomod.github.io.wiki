@@ -1,4 +1,4 @@
-When looking for a meeting room in the https://z.imt.fr/:[IMT-A Zimbra], search for an available room with a code starting with `NA-`, excluding:
+When looking for a meeting room in the https://z.imt.fr/:[IMT-A Zimbra], search for any available room with a code starting with `NA-` (stands for "NANTES"), **excluding**:
 
 - rooms starting with `NA-M` (stands for "maison des élèves"),
 - room `NA-BESSE-60-VC` (amphitheater, not adapter for meetings, and can be overridden for conferences/seminars).
