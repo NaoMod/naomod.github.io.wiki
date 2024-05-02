@@ -4,31 +4,38 @@
 |Floor number
 |Room number
 |Available space
+|Comments
 
 |11
 |1st
 |114
 |2
+|No screens.
+
 
 |11
 |2nd
 |207
 |2
+|Screens available.
 
 |34
 |1st
 |104
 |2
+|
 
 |34
 |3rd
 |308
 |6
+|Screens available. Next to Naomod quarters.
 
 |34
 |4th
 |406
 |4
+|
 
 |===
 
