@@ -1,8 +1,6 @@
 Welcome new NaoMod member!
 
-Here you'll find some information you need about your stay in NaoMod.
-
-Useful pages: 
+In the following pages you will find some needed information about your stay in NaoMod:
 
 - [Responsibilities](responsibilities)
 - [Practical information for IMT Atlantique](Practical-Information-for-IMT-Atlantique)
