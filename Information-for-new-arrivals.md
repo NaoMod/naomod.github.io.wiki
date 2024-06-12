@@ -1,6 +1,6 @@
 Welcome new NaoMod member!
 
-Here you'll find the information you need about your stay in NaoMod.
+Here you'll find some information you need about your stay in NaoMod.
 
 Useful pages: 
 
@@ -11,3 +11,8 @@ Useful pages:
 - [IMT-A and NU Digital Resources](IMT‐A-and-NU-Digital-Resources)
 - [Housing in Nantes](Housing-in-Nantes)
 - [Old (outdated) wiki](https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home)
+
+First things to do:
+
+- Learn about Matrix [here](Matrix-guide), and ask for an invite to the team group from the Matrix [responsible(responsibilities)
+- If you stay more than one month ask the IMT-A department secretary to create a school account and an access card
