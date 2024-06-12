@@ -4,7 +4,7 @@ Here you'll find the information you need about your stay in NaoMod. The page al
 
 **Who to ask to:** look at the page [Responsibilities](responsibilities)
 
-**Available software:** look at the page [IMT-A and NU Digital Resources](imt-a-and-nu-digital-resources)
+**Available software:** look at the page [IMT-A and NU Digital Resources](IMT‐A-and-NU-Digital-Resources)
 
 # IMT Atlantique
 
