@@ -3,7 +3,9 @@ Welcome new NaoMod member!
 Here you'll find the information you need about your stay in NaoMod,
 let's get started.
 
-**Who to ask to:** look at the page [Responsibilities][responsibilities]
+**Who to ask to:** look at the page [Responsibilities](responsibilities)
+
+**Available software:** look at the page [IMT and NU Digital Resources](imt-and-nu-digital-resources)
 
 # IMT Atlantique
 
