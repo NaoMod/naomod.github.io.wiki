@@ -1,4 +1,4 @@
-Our owl "zoo" repository with model examples (This is great for models in the Ecore modeling language): https://github.com/atlanmod/atlantic-zoo/tree/main/AtlantEcore
+Our own "zoo" repository with model examples (This is great for models in the Ecore modeling language): https://github.com/atlanmod/atlantic-zoo/tree/main/AtlantEcore
 
 Some examples of repositories that contain models of different modeling languages: 
 
