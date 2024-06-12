@@ -7,7 +7,9 @@ let's get started.
 
 # IMT Atlantique
 
-  - IMT Atlantique
+  - Arriving: https://www.imt-atlantique.fr/en/about/campus/nantes-campus
+
+  - Offices
       - Massimo: B229
       - Gerson: B207
       - Department Secretary (Catherine): B214
@@ -130,46 +132,6 @@ let's get started.
           - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
           - Si cours à remplacer, préciser le nom du remplaçant :
       - For conferences, you must also detail services included in the price
-
-
-## Arriving
-
-### Maps
-
-IMT Atlantique on [Google Maps](https://maps.google.com/maps?f=q&hl=fr&geocode=&time=&date=&ttype=&q=4,+rue+Alfred+Kastler+Nantes&sll=37.0625,-95.677068&sspn=49.043149,64.511719&ie=UTF8&z=16&iwloc=addr&om=0)
-
-In this map [1](http://www.bde-emn.fr/images/campus/plan.jpg) you can see the
-university (blue), the student building (orange), the restaurant (purple) and
-the gym (green). Here is a detail on the student buildings:
-[2](http://www.bde-emn.fr/images/campus/residence.jpg).
-
-### From the airport
-
-Take the airport shuttle and get off at Commerce. You can buy the shuttle ticket
-directly on the bus. The ticket is around 9 euros and it lasts one hour (it
-should be enough time to arrive at EMN). At Commerce take the tram line 1
-direction La Beaujoire to the terminus. Then take the bus 75 or C6 to Gachet and
-get off at La Chantrerie - Grandes Écoles, just opposite IMT Atlantique.
-
-## From the train station
-
-Take the north exit ; Take the tram line 1 direction La Beaujoire to the
-terminus. Then take the bus 75 or C6 to Gachet and get off at La Chantrerie -
-Grandes Écoles, just opposite IMT Atlantique.
-
-On the bus, you can buy single tickets, valid for 75 minutes. Other kinds of
-tickets can be bought on the automatic counters at every tram stop.
-
-  - Here is the map of the bus/tram lines in Nantes:
-    [3](https://www.tan.fr/adminsite/objetspartages/liste_fichiergw.jsp?OBJET=DOCUMENT&CODE=1227809375418&LANGUE=0)
-
-
-
-  - Here is the map for the night service:
-    [4](https://www.tan.fr/adminsite/objetspartages/liste_fichiergw.jsp?OBJET=DOCUMENT&CODE=1227809820196&LANGUE=0)
-
-The school is at the stop of La Chantrerie - Grandes Écoles. The stop is served
-by two bus lines during the day (75, C6) and one during the night (C).
 
 # Nantes Université
 
