@@ -23,8 +23,6 @@ let's get started.
       - **TODO**: If you stay more than one month ask the department secretary
         to create a school account
 
-  - General information for digital resources (in French, requires your school account to be activated first) from <https://intranet.imt-atlantique.fr/catalogue-disi/>
-
   - E-mail
       - If you have the rights for an e-mail account it will be in the
         form:
