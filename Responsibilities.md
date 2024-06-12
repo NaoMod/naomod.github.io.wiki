@@ -2,6 +2,8 @@
 | --------------------------------------- | ------------- |
 | **General**                             |               |
 | Responsibilities document               | Massimo       |
+| Team responsible                        | Massimo       |
+| Team adjoint responsible                | Gerson        |
 | Meeting organization                    | Erwan         |
 | IMT booking                             | Theo          |
 | Arrival of new members                  | Massimo       |
