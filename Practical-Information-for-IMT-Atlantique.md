@@ -99,7 +99,7 @@
       - Plan things in advance:
           - France: at least 2 weeks before departure
           - International: at least 1 month before departure
-      - Send an email to sec-dapi`<at>`imt-atlantique`<dot>`fr and Gerson with the following template (in french):
+      - Send an email to sec-dapi`<at>`imt-atlantique`<dot>`fr and the team responsible with the following template (in french):
           - Date :
           - Lieu :
           - Objet de la mission :
