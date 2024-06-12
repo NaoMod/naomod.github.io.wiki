@@ -3,18 +3,18 @@ Welcome new NaoMod member!
 Here you'll find the information you need about your stay in NaoMod,
 let's get started.
 
-# Practical Information
+# Responsibilities
+  - look at the page [Responsibilities][responsibilities]
 
-  - Department
+# IMT Atlantique
+
+  - IMT Atlantique
       - Massimo: B229
       - Gerson: B207
       - Department Secretary (Catherine): B214
       - Meeting rooms: B218, C114, C108
       - Coffee/fridge/printer/mailbox room: B212a
       - Toilets: B235, A237, A109
-
-  - Responsibilities
-      - look at the page [Responsibilities][responsibilities]
 
   - Account
       - **TODO**: If you stay more than one month ask the department secretary
@@ -132,34 +132,10 @@ let's get started.
           - Si cours à remplacer, préciser le nom du remplaçant :
       - For conferences, you must also detail services included in the price
 
-# Internet resources
 
-  - NaoMod Mailing List
-      - ls2n-naomod@univ-nantes.fr
-      - **TODO**: if you are a new member of the team ask the responsible for
-        mailing lists ([see responsibilities][responsibilities]) to be added to
-        the Mailing Lists (of the team, of the department, of the labs...)
-      - **TODO**: send to the mailing list of the team an e-mail with your
-        contacts: e-mail address for official communication, etc..
+## Arriving
 
-  - NaoMod Instant messages (Matrix)
-      - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
-      - **TODO**: ask for an invite from another team member.
-
-  - List of git servers
-      - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
-
-  - IMT-Atlantique intranet
-      - <https://intranet.imt-atlantique.fr/>
-
-  - IMT-Atlantique Staff list
-      - <https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/>
-
-  - [Proceedings Repository][proceedings-repository]
-
-# Arriving
-
-## Maps
+### Maps
 
 IMT Atlantique on [Google Maps](https://maps.google.com/maps?f=q&hl=fr&geocode=&time=&date=&ttype=&q=4,+rue+Alfred+Kastler+Nantes&sll=37.0625,-95.677068&sspn=49.043149,64.511719&ie=UTF8&z=16&iwloc=addr&om=0)
 
@@ -168,7 +144,7 @@ university (blue), the student building (orange), the restaurant (purple) and
 the gym (green). Here is a detail on the student buildings:
 [2](http://www.bde-emn.fr/images/campus/residence.jpg).
 
-## From the airport
+### From the airport
 
 Take the airport shuttle and get off at Commerce. You can buy the shuttle ticket
 directly on the bus. The ticket is around 9 euros and it lasts one hour (it
@@ -195,6 +171,33 @@ tickets can be bought on the automatic counters at every tram stop.
 
 The school is at the stop of La Chantrerie - Grandes Écoles. The stop is served
 by two bus lines during the day (75, C6) and one during the night (C).
+
+# Nantes Université
+
+# Internet resources
+
+  - NaoMod Mailing List
+      - ls2n-naomod@univ-nantes.fr
+      - **TODO**: if you are a new member of the team ask the responsible for
+        mailing lists ([see responsibilities][responsibilities]) to be added to
+        the Mailing Lists (of the team, of the department, of the labs...)
+      - **TODO**: send to the mailing list of the team an e-mail with your
+        contacts: e-mail address for official communication, etc..
+
+  - NaoMod Instant messages (Matrix)
+      - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
+      - **TODO**: ask for an invite from another team member.
+
+  - List of git servers
+      - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
+
+  - IMT-Atlantique intranet
+      - <https://intranet.imt-atlantique.fr/>
+
+  - IMT-Atlantique Staff list
+      - <https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/>
+
+  - [Proceedings Repository][proceedings-repository]
 
 # Housing
 
