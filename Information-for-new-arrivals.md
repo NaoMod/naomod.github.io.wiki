@@ -1,7 +1,6 @@
 Welcome new NaoMod member!
 
-Here you'll find the information you need about your stay in NaoMod,
-let's get started.
+Here you'll find the information you need about your stay in NaoMod. The page also contains some tasks for you, marked as **todo**.
 
 **Who to ask to:** look at the page [Responsibilities](responsibilities)
 
@@ -81,11 +80,10 @@ let's get started.
               - **TODO**: ask for indications for the underground exit
 
   - Wifi
-      - Eduroam
+      - Eduroam (https://intranet.imt-atlantique.fr/service/acces-au-reseau-wi-fi/eduroam/)
           - SSID: eduroam
-          - username: your CAS username
+          - username: your CAS username + @imta.fr (e.g. j21doe@imta.fr)
           - password: your CAS password
-          - to use your IMT credentials in another university you must add `@imta.fr` after your CAS username (e.g. j21doe@imta.fr)
       - Guest wifi
           - SSID: invite
           - username: guest
