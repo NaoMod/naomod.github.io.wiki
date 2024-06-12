@@ -3,8 +3,7 @@ Welcome new NaoMod member!
 Here you'll find the information you need about your stay in NaoMod,
 let's get started.
 
-# Who's who:
-  - look at the page [Responsibilities][responsibilities]
+**Who to ask to:** look at the page [Responsibilities][responsibilities]
 
 # IMT Atlantique
 
