@@ -2,16 +2,8 @@
   - NaoMod Instant messages (Matrix)
       - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
 
-  - LS2N account
-      - Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join LS2N
-
   - NaoMod Mailing List
       - ls2n-naomod@univ-nantes.fr
-      - **TODO**: if you are a new member of the team ask the responsible for
-        mailing lists ([see responsibilities][responsibilities]) to be added to
-        the Mailing Lists (of the team, of the department, of the labs...)
-      - **TODO**: send to the mailing list of the team an e-mail with your
-        contacts: e-mail address for official communication, etc..
 
   - List of git servers
       - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
@@ -21,6 +13,3 @@
 
   - IMT-Atlantique Staff list
       - <https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/>
-
-  - [Proceedings Repository][proceedings-repository]
-
