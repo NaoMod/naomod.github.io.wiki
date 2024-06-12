@@ -1,7 +1,7 @@
 | Task                                    | Responsible   |
 | --------------------------------------- | ------------- |
 | **General**                             |               |
-| Responsibilities document               | Massimo       |
+| Responsibilities wiki page              | Massimo       |
 | Team responsible                        | Massimo       |
 | Team adjoint responsible                | Gerson        |
 | Meeting organization                    | Erwan         |
