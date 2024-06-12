@@ -15,7 +15,7 @@
 | Website - Admin                         | Matthew       |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
-| Mailing lists and team email addresses  | Hugo          |
+| Mailing lists                           | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
