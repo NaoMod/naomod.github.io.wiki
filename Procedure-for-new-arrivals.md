@@ -3,7 +3,7 @@ Welcome new NaoMod member!
 Here you'll find the information you need about your stay in NaoMod,
 let's get started.
 
-# Responsibilities
+# Who's who:
   - look at the page [Responsibilities][responsibilities]
 
 # IMT Atlantique
@@ -216,15 +216,6 @@ by two bus lines during the day (75, C6) and one during the night (C).
             telephone connector (an inverted T) - There is no wireless
             in your room
           - Ask for a cable to the hardware responsible ([see responsibilities][responsibilities])
-
-# At the departure
-
-  - **TODO**: Give hardware to the hardware responsible ([see responsibilities][responsibilities])
-  - **TODO**: Give the key to the department secretary
-  - **TODO**: Give the card to the department secretary
-      - first, take your money back from the cafeteria
-  - **TODO**: Give your new address to the department secretary (to
-    forward mails)
 
 [responsibilities]: Responsibilities
 [practical-info-maison-des-eleves]: https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/practical-info-maison-des-eleves
