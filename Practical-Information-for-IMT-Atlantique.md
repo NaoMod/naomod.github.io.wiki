@@ -8,10 +8,6 @@
       - Coffee/fridge/printer/mailbox room: B212a
       - Toilets: B235, A237, A109
 
-  - Account
-      - **TODO**: If you stay more than one month ask the department secretary
-        to create a school account
-
   - E-mail
       - If you have the rights for an e-mail account it will be in the
         form:
@@ -37,7 +33,6 @@
             - Password: your CAS password
 
   - Access card
-      - **TODO**: Ask the department secretary for an access card
       - If you have the right to a personalized card, you will get an
         appointment for a photo
       - All the payments in the school are performed through the card
@@ -67,7 +62,6 @@
           - sometimes it is difficult to find the guard, since she moves
             around the building
               - the underground exit towards the parking is always open
-              - **TODO**: ask for indications for the underground exit
 
   - Wifi
       - Eduroam (https://intranet.imt-atlantique.fr/service/acces-au-reseau-wi-fi/eduroam/)
