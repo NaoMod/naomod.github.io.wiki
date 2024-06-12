@@ -106,6 +106,7 @@ Here you'll find the information you need about your stay in NaoMod. The page al
               - add the printer using the address 192.168.80.26 and the protocol LDP (update July 2023)
 
   - Snail mail
+      - you can leave it to the secretary
       - for personal mails, you have to buy the stamp
       - snail mail leaves every day at 16:00
   
