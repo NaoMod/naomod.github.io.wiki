@@ -14,5 +14,5 @@ Useful pages:
 
 First things to do:
 
-- Learn about Matrix [here](Matrix-guide), and ask for an invite to the Naomod space from the Matrix [responsible](responsibilities)
-- If you stay more than one month ask the IMT-A [department secretary](Practical-Information-for-IMT-Atlantique) to create a school account and an access card
+- Learn about Matrix [here](Matrix-guide), and ask for an invite to the Naomod space from the [Matrix responsible](responsibilities)
+- If you stay more than one month ask the [IMT-A department secretary](Practical-Information-for-IMT-Atlantique) to create a school account and an access card
