@@ -1,0 +1,118 @@
+  - Arriving: https://www.imt-atlantique.fr/en/about/campus/nantes-campus
+
+  - Offices
+      - Massimo: B229
+      - Gerson: B207
+      - Department Secretary (Catherine): B214
+      - Meeting rooms: B218, C114, C108
+      - Coffee/fridge/printer/mailbox room: B212a
+      - Toilets: B235, A237, A109
+
+  - Account
+      - **TODO**: If you stay more than one month ask the department secretary
+        to create a school account
+
+  - E-mail
+      - If you have the rights for an e-mail account it will be in the
+        form:
+          - name.surname@imt-atlantique.fr
+      - Additionally, an alias for this address will be created:
+          - name.surname@ls2n.fr
+      - You can manage the account from:
+          - <https://z.imt.fr/zimbra>
+      - You can also activate a redirect towards another account: check
+        out the [Redirecting\_e-mails][redirecting-emails]
+        wiki page. In case you run into any trouble ask the department
+        secretary.
+      - Configuration for mail client:
+          - Incoming (IMAP):
+            - Address: z.imt.fr
+            - Port: 993
+            - Login: your email address
+            - Password: your CAS password
+          - Outgoing (SMTP):
+            - Address: z.imt.fr
+            - Port: 587
+            - Login: your email address
+            - Password: your CAS password
+
+  - Access card
+      - **TODO**: Ask the department secretary for an access card
+      - If you have the right to a personalized card, you will get an
+        appointment for a photo
+      - All the payments in the school are performed through the card
+          - you can charge the card by asking the cafeteria staff in the
+            main building
+          - or you can use an automatic counter to recharge by credit
+            card, in front of the restaurant
+          - or you can recharge it [online](https://click-collect-pwa-z27s67eciq-ew.a.run.app/)
+              - create your account [here](https://api.x-gil.fr/api-register?site=IMT44), your _identifiant_ is written on your restaurant receipt (it looks like `INIT-XXXX`).
+              - you can contact [Kaddour Fellah](https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/?s=&mruc=kaddour+fellah) if you have issues related to your restaurant account
+          - remember to ask for the remaining money back when your contract
+            is over
+      - The card gives you access to the gym too
+      - (Only for IMT exclusive contracts) If you need to access the FST buildings (11 and 34) using the same card, follow the process below:
+          - Send an email to Nathalie.Rigolage (Nathalie.Rigolage`<at>`univ-nantes`<dot>`fr) (in french) informing your current status at IMT and asking her to activate your badge to access LS2N facilities at FST.
+          - She will schedule a day to reach her at her office and activate it.
+              - 2 chemin de la Houssinière, Bureau : bâtiment 15, rdc, bureau I013
+          - If she is unreachable for any reason, you should follow the same procedure by sending the message to Christophe Rouault (christophe.rouault`<at>`univ-nantes`<dot>`fr)
+
+  - Enter/exit
+      - Opening hours: Monday - Friday, 7:00 - 20:00
+      - You can enter the building outside of the opening hours only if
+        you have an access card with your photo on it
+      - When you are inside the building you can stay as long as you
+        want (e.g. after 20:00)
+          - to exit the building you can ask the guard to open
+          - sometimes it is difficult to find the guard, since she moves
+            around the building
+              - the underground exit towards the parking is always open
+              - **TODO**: ask for indications for the underground exit
+
+  - Wifi
+      - Eduroam (https://intranet.imt-atlantique.fr/service/acces-au-reseau-wi-fi/eduroam/)
+          - SSID: eduroam
+          - username: your CAS username + @imta.fr (e.g. j21doe@imta.fr)
+          - password: your CAS password
+      - Guest wifi
+          - SSID: invite
+          - username: guest
+          - ask for the password to the help desk at the entrance
+
+  - Printer
+      - MultiDAPI2 (192.168.80.26)
+          - Automatic configuration as network printer on *\\\\imprimantes*
+          - If needed, more information on the printers:
+            <https://intranet.imt-atlantique.fr/wp-content/uploads/2016/12/ConnexionImprimanteNantes.pdf.pdf>
+          - Manual setup on Linux with CUPS:
+              - go to <http://localhost:631> then administration and add a printer
+              - Complete the form with the following information: 
+                - URI: `socket://192.168.80.26`
+                - Name, Description and Location: whatever you want
+                - Brand: Ricoh
+                - Model: Ricoh PDF Printer
+          - Manual setup on macOS: 
+              - download these drivers: http://support.ricoh.com/bb/html/dr_ut_e/re2/model/mpc3004ex/mpc3004ex.htm?lang=fr
+              - add the printer using the address 192.168.80.26 and the protocol LDP (update July 2023)
+
+  - Snail mail
+      - you can leave it to the secretary
+      - for personal mails, you have to buy the stamp
+      - snail mail leaves every day at 16:00
+  
+  - Travel / Conferences
+      - Non-permanent members: plan things with your supervisor 
+      - Plan things in advance:
+          - France: at least 2 weeks before departure
+          - International: at least 1 month before departure
+      - Send an email to sec-dapi`<at>`imt-atlantique`<dot>`fr and Gerson with the following template (in french):
+          - Date :
+          - Lieu :
+          - Objet de la mission :
+          - Nombre de personne(s) : Si plusieurs personnes font le même déplacement, grouper la mission en une demande.
+          - Trajets : Dans l'idéal, les horaires recherchés par le voyageur ou au moins, les contraintes.
+          - Réductions éventuelles / carte de fidélité :
+          - Imputation de la mission : Quel budget finance la mission ?
+          - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
+          - Si cours à remplacer, préciser le nom du remplaçant :
+      - For conferences, you must also detail services included in the price
