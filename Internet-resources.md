@@ -1,7 +1,6 @@
 
   - NaoMod Instant messages (Matrix)
       - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
-      - **TODO**: ask for an invite from another team member.
 
   - LS2N account
       - Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join LS2N
