@@ -20,7 +20,6 @@ let's get started.
   - Account
       - **TODO**: If you stay more than one month ask the department secretary
         to create a school account
-      - LS2N account: Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join LS2N
 
   - General information and help available (in French, requires your school account to be activated first) from <https://intranet.imt-atlantique.fr/assistance-support/informatique/didacticiels/>
 
@@ -137,6 +136,12 @@ let's get started.
 
 # Internet resources
 
+  - NaoMod Instant messages (Matrix)
+      - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
+      - **TODO**: ask for an invite from another team member.
+
+  - LS2N account: Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join LS2N
+
   - NaoMod Mailing List
       - ls2n-naomod@univ-nantes.fr
       - **TODO**: if you are a new member of the team ask the responsible for
@@ -144,10 +149,6 @@ let's get started.
         the Mailing Lists (of the team, of the department, of the labs...)
       - **TODO**: send to the mailing list of the team an e-mail with your
         contacts: e-mail address for official communication, etc..
-
-  - NaoMod Instant messages (Matrix)
-      - See [this wiki page](https://github.com/NaoMod/naomod.github.io/wiki/Matrix-guide)
-      - **TODO**: ask for an invite from another team member.
 
   - List of git servers
       - https://github.com/NaoMod/naomod.github.io/wiki/List-of-git-servers
