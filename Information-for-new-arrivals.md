@@ -15,6 +15,6 @@ Useful pages:
 If you stay more than one month, here are the first things to do:
 
 - Learn about Matrix [here](Matrix-guide), and ask for an invite to the Naomod space from the [Matrix responsible](responsibilities)
-- Ask the [IMT-A department secretary](Practical-Information-for-IMT-Atlantique) to create a school account and an access card
+- Ask the [IMT-A department secretary](Practical-Information-for-IMT-Atlantique) to create a IMT-A account and an access card
 - Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join the LS2N laboratory
  
