@@ -8,7 +8,6 @@
 | IMT booking                             | Theo          |
 | Arrival of new members                  | Massimo       |
 | LS2N                                    | Gerson        |
-| Procedures                              | Massimo       |
 | X                                       | Hugo          |
 | **Website**                             |               |
 | Website - Software                      | Gerson        |
