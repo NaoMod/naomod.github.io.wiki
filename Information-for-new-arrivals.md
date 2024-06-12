@@ -10,7 +10,7 @@ In the following pages you will find some needed information about your stay in 
 - [Housing in Nantes](Housing-in-Nantes)
 - [Old (outdated) wiki](https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home) (requires an IMT-A account)
 
-If you stay more than one month, here are the first things to do at the start of your contract:
+If you stay more than one month, here are the first tasks that you must do at the start of your contract:
 
 - Learn about Matrix [here](Matrix-guide), and ask for an invite to the Naomod space from the [Matrix responsible](responsibilities)
 - Ask the [IMT-A department secretary](Practical-Information-for-IMT-Atlantique) to create a IMT-A account and an access card
