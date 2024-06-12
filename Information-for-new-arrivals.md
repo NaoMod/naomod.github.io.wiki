@@ -8,7 +8,7 @@ In the following pages you will find some needed information about your stay in 
 - [Internet resources](Internet-resources)
 - [IMT-A and NU digital resources](IMT‐A-and-NU-Digital-Resources)
 - [Housing in Nantes](Housing-in-Nantes)
-- [Old (outdated) wiki](https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home)
+- [Old (outdated) wiki](https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home) (requires an IMT-A account)
 
 If you stay more than one month, here are the first things to do at the start of your contract:
 
