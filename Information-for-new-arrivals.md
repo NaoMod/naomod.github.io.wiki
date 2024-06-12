@@ -12,9 +12,11 @@ Useful pages:
 - [Housing in Nantes](Housing-in-Nantes)
 - [Old (outdated) wiki](https://git-atlanmod.mines-nantes.fr/atlanmod/doc/wikis/home)
 
-If you stay more than one month, here are the first things to do:
+If you stay more than one month, here are the first things to do at the start of your contract:
 
 - Learn about Matrix [here](Matrix-guide), and ask for an invite to the Naomod space from the [Matrix responsible](responsibilities)
 - Ask the [IMT-A department secretary](Practical-Information-for-IMT-Atlantique) to create a IMT-A account and an access card
 - Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join the LS2N laboratory
+- Ask the [responsible for mailing lists](responsibilities) to be added to the [mailing lists](Internet-resources) (of the team, of the department, of the labs...)
+- Send to the [team mailing list](Internet-resources) an e-mail with your contacts: e-mail address for official communication, etc..
  
