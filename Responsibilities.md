@@ -1,7 +1,6 @@
 | Task                                    | Responsible   |
 | --------------------------------------- | ------------- |
 | **General**                             |               |
-| Responsibilities wiki page              | Massimo       |
 | Team responsible                        | Massimo       |
 | Team adjoint responsible                | Gerson        |
 | Meeting organization                    | Erwan         |
@@ -9,10 +8,10 @@
 | Arrival of new members                  | Massimo       |
 | LS2N                                    | Gerson        |
 | X                                       | Hugo          |
-| **Website**                             |               |
-| Website - Software                      | Gerson        |
-| Website - Team Members                  | Matthew       |
-| Website - Admin                         | Matthew       |
+| **Websites**                            |               |
+| https://naomod.github.io/               | Matthew       |
+| https://www.atlanmod.org/               | Gerson        |
+| https://www.lowcomote.eu/               | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Mailing lists                           | Hugo          |
