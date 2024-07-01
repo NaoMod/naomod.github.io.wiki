@@ -7,7 +7,11 @@ We usually also spend the day together (same working area, shared lunch, etc.) t
 
 ### Locations
 
-The weekly meetup takes place either at the IMT-A or at the FST.
+The weekly meetup takes place in a meeting room either at the IMT-A or at the FST, as given by this calendar:
+  - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
+  - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
+
+Starting September 2024, **the team meetup takes place at the FST the first Monday of each month** (eg. September 2, October 7, November 4, and so on).
 
 #### IMT-A
 
@@ -16,23 +20,18 @@ The weekly meetup takes place either at the IMT-A or at the FST.
 - **Available working areas**: Most of the team members have assigned offices. 
 If someone with an assigned office is absent, his/her spot can be used for the day by someone without an assigned office − _do not hesitate to ask the team on Matrix._
 
-
-
 #### Faculté des sciences et techniques (FST)
 
 - **Address**: Campus Lombarderie, Building 34, 2 Chemin de la Houssinière, Nantes
-- **Lunch**: at the CROUS Lombarderie campus restaurant
+- **Lunch**: at the CROUS Lombarderie campus restaurant (or the CROUS Tertre when Lombarderie is closed during summer)
 - **Available working areas**: 
   - Naomod offices, where there are both _assigned_ spots (currently, 4), and _free-to-use_ spots (currently, 3).
-  - Shared coworking offices of the laboratory − if not currently full or used for internships/visitors.
+  - [Shared coworking offices of the laboratory](https://github.com/NaoMod/naomod.github.io/wiki/Co%E2%80%90working-spaces-at-FST), if not currently full or used for internships/visitors
 
 
 ### Schedule and organization
 
 - **Date**: every Monday at 9:30am
-- **Location**: a booked meeting room, as given by this calendar:
-  - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
-  - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
 - **Program (in this order)** :
   - Weekly seminar: 30 minutes slot (~15 minutes for the talk, ~15 minutes for discussions)
   - "Show and Tell": 30 minutes slot
