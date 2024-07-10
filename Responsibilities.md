@@ -11,7 +11,7 @@
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
 | https://www.atlanmod.org/               | Gerson        |
-| https://www.lowcomote.eu/               | Theo          |
+| https://lowcomote.eu/               | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Mailing lists                           | Hugo          |
