@@ -10,7 +10,7 @@
 | X                                       | Hugo          |
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
-| https://atlanmod.org/               | Gerson        |
+| https://www.atlanmod.org/               | Gerson        |
 | https://lowcomote.eu/               | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
