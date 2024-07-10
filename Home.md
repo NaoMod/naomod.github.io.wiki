@@ -1,1 +1,1 @@
-Welcome to the naomod.github.io wiki!
+Welcome to the NaoMod wiki!
