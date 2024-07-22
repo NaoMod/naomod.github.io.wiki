@@ -5,18 +5,18 @@
 | Team adjoint responsible                | Gerson        |
 | Meeting organization                    | Erwan         |
 | IMT booking                             | Theo          |
-| Arrival of new members                  | Massimo       |
 | LS2N                                    | Gerson        |
-| X                                       | Hugo          |
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
+| https://x.com/naomod_team               | Hugo          |
 | https://www.atlanmod.org/               | Gerson        |
-| https://lowcomote.eu/               | Theo          |
+| https://lowcomote.eu/                   | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Mailing lists                           | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
 | Conferences calendar                    | Jean-Marie    |
-| GitHub                                  | James         |
-| Team wiki                               | Théo          |
+| https://github.com/NaoMod               | James         |
+| https://gitlab.univ-nantes.fr/naomod    | ???           |
+| https://github.com/NaoMod/naomod.github.io/wiki | Théo          |
