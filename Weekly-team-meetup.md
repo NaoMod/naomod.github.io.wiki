@@ -57,19 +57,22 @@ Each Weekly Seminar is a 30 minutes slot where a talk is given by one member of 
 
 The schedule of planned seminars is available [on this page](https://naomod.github.io/seminars).
 
-We alternate by period between two main seminar types: the *paper of the week* and the *tool of the week* − see next sections for details on each type.
+<!-- We alternate by period between two main seminar types: the *paper of the week* and the *tool of the week* − see next sections for details on each type. -->
 
-Before your talk, please send Erwan the following information:
+Two formats of presentation are possible : *paper of the week* and *tool of the week* − see next sections for details on each format.
 
-- Title of the talk (such as the title of the paper and/or tool)
-- Authors of the paper and/or tool (if relevant)
-- Link to the paper and/or tool (if relevant)
-- Venue/journal where the paper was or will be published (if relevant)
+Before your presentation, please send Erwan the following information:
+
+- Title of the presentation (such as the title of the paper and/or tool),
+- Format of the presentation (paper or tool),
+- Authors of the paper and/or tool (if relevant),
+- Link to the paper and/or tool (if relevant),
+- Venue/journal where the paper was or will be published (if relevant).
 
 _Note: of course, if the weekly seminar is dedicated to an invited speaker, constraints listed in this document do not apply._
 
 
-### Tool of the week (_starting on 27/05/2024_)
+### Tool of the week
 
 A _tool of the week_ presentation should present a tool of any kind, such as (but not limited to):
 
@@ -80,9 +83,9 @@ A _tool of the week_ presentation should present a tool of any kind, such as (bu
 
 In addition to any material he/she may require to present (the website of the tool, the paper of the tool, self-made slides, etc), the presenter *must* give a prepared live demo/tutorial showcasing the tool.
 
-### Paper of the week (_from 06/11/2023 to 13/05/2024_)
+### Paper of the week
 
-A _paper of the week_ presentation should summarize/explain/comment one existing research paper fitting in one of the following themes (as of 06/11/2023):
+A _paper of the week_ presentation should summarize/explain/comment one existing research paper fitting in one of the following themes :
 
 - **Digital twins**
 - **Machine Learning**, more precisely one of:
@@ -93,7 +96,6 @@ A _paper of the week_ presentation should summarize/explain/comment one existing
   - Software Engineering for Sustainability
 
 If judged relevant and/or useful, the rule above can be ignored and the talk can be about ongoing research work, research ideas, or can be a rehearsal of an upcoming important presentation.
-
 
 
 ## "Show and Tell"
