@@ -13,10 +13,8 @@
 | https://lowcomote.eu/                   | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
-| Mailing lists                           | Hugo          |
 | Hardware                                | Hugo          |
 | Team activity calendar                  | Hugo          |
-| Conferences calendar                    | Jean-Marie    |
 | https://github.com/NaoMod               | James         |
 | https://gitlab.univ-nantes.fr/naomod    | ???           |
-| https://github.com/NaoMod/naomod.github.io/wiki | Théo          |
+| https://github.com/NaoMod/naomod.github.io/wiki | Théo  |
