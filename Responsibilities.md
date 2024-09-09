@@ -5,7 +5,7 @@
 | Team adjoint responsible                | Gerson        |
 | Meeting organization                    | Erwan         |
 | IMT booking                             | Theo          |
-| LS2N liaison                            | Dalila        |
+| LS2N liaison                            | Gerson        |
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
 | https://x.com/naomod_team               | Hugo          |
