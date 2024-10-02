@@ -3,7 +3,7 @@ Following is the list of git servers for the NaoMod group. Follow the descriptio
 * GitHub - atlanmod group (https://github.com/atlanmod) 
     - For open-source tools, public texts, public presentations, and mature experiments/prototypes
 * GitHub - NaoMod group (https://github.com/NaoMod) 
-    - For the website and the wiki itself
+    - For the website, paper artifacts, thesis, and the wiki itself
 * Gitlab UN (https://gitlab.univ-nantes.fr/) 
     - For private repositories, unfinished work, papers, under development tools, experiments, and private presentations
 * Gitlab Atlanmod (~~https://git-atlanmod.mines-nantes.fr/~~) 
