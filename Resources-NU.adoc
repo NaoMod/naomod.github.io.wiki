@@ -1,3 +1,10 @@
+== Digital services 
+
+List of available tools is available on the https://intraperso.univ-nantes.fr/outils-numeriques-2[intranet].
+
+
+== Available co-working spaces
+
 [cols="5*^"]
 |===
 |Building number 

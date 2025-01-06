@@ -1,3 +1,6 @@
+
+## Practical information
+
   - Arriving: https://www.imt-atlantique.fr/en/about/campus/nantes-campus
 
   - Offices
@@ -110,3 +113,73 @@
           - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
           - Si cours à remplacer, préciser le nom du remplaçant :
       - For conferences, you must also detail services included in the price
+
+
+## Digital services
+
+Your institutional accounts give you access to many resources such as software, online libraries or newspapers.
+
+The DISI lists software they offer [here](https://intranet.imt-atlantique.fr/catalogue-disi/logiciel/).
+
+In short you can get:
+
+### Overleaf
+
+Just log in [here](https://www.overleaf.com/institutional-login) using your IMT email to get a professional account.
+
+### Microsoft software
+
+- Office & Office online
+- Development tools & tutorials
+- Windows license
+
+#### Steps to access:
+
+1. login to [pairuc](https://pairuc.imt-atlantique.fr/rucadmin/entry/vue-perso.php)
+2. in the "Profil" page make sure you checked "Communiquer mes données pour l'utilisation de Microsoft Azure"
+3. wait, IMT account are synchronized with Microsoft twice a day
+4. login in [office.com](https://www.office.com) using your IMT email, you may have to create a new password and activate your account
+
+Using the same account you can access [Azure DevToolsForTeaching](http://aka.ms/devtoolsforteaching) portal to get licenses for development related software and OS.
+
+### Online libraries and databases
+
+See [this page](https://intranet.imt-atlantique.fr/ressources-documentaires/revues-bddenligne/) that lists and details how to access these resources.
+
+### Remote access & VPN
+
+#### Windows virtual machine
+
+You can use [Campus Distant](https://campusdistant2.telecom-bretagne.eu/Citrix/campusv3Web/) to start a Windows 10 virtual machine inside IMT network.
+
+#### VPN
+
+IMT offers VPN access, go [here](https://vpn-44.imt-atlantique.fr) to get the client and/or OpenVPN configuration files.
+
+#### Proxy
+
+There are several proxies available depending on your need. This [page](https://intranet.imt-atlantique.fr/catalogue-disi/proxy-3/) summarizes what proxy you need to use.
+
+### Github products
+
+(Only for PhD students). With institutional e-mail and a certificate, you can subscribe to the "[GitHub Student Developer Pack](https://education.github.com/pack)," which gives you access to a set of products from Github and partners.
+
+## Meeting rooms
+
+When looking for a meeting room in the https://z.imt.fr/:[IMT-A Zimbra], search for any available room with a code starting with `NA-` (stands for "NANTES"), **excluding**:
+
+- rooms starting with `NA-M` (stands for "maison des élèves"),
+- room `NA-BESSE-60-VC` (amphitheater, not adapter for meetings, and can be overridden for conferences/seminars).
+
+You may prefer rooms closest to our corridor, either in building B (such as `na-b218`) or C (such as `NA-C114-8`).
+
+Note that most room identifiers include:
+
+- the **size** of the zoom (_eg. `NA-C114-8` is located in building C in room C114, and can hold 8 people_) , 
+- whether the room is equipped for **video conferencing**, written as `VC` (_eg. `NA-A125-16-VC` is located in building A in room A125, can hold 16 people, and is equipped for video conferencing_)
+
+
+## Misc
+
+- IMT-Atlantique intranet: <https://intranet.imt-atlantique.fr/>
+- IMT-Atlantique Staff list: <https://intranet.imt-atlantique.fr/ecole/lorganigramme/annuaire/>

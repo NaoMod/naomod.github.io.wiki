@@ -46,7 +46,7 @@ It is possible to participate remotely to a meetup using Zoom.
 1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room, then use the URL in said Matrix room to join with Zoom.
 2. If you are in the physical meeting room, and someone wishes to join remotely:
     - Either the room has a visio system, and you can call `213.244.140.110` (which is the Zoom server in Germany)
-    - Or the room has no visio system, in which case use the [dedicated laptop](https://github.com/NaoMod/naomod.github.io/wiki/Naomod-hybrid-meetings-laptop) and Jabra hardware (IMT-A only) 
+    - Or the room has no visio system, in which case use the dedicated laptop with Jabra hardware (IMT-A only) 
 
 
 
@@ -116,3 +116,34 @@ A flash talk should last around one minute, and **must mandatorily rely on minim
 - **One by one, each participant will be asked to speak**. When this happens, the host will be responsible for showing the participant's single picture on screen during his/her flash talk.
 
 *Additional rule: it is forbidden to state "I don't have much/interesting to share" at the start of a flash talk!*
+
+
+## Remote meeting Zoom laptop (IMT-A only)
+
+An old reconfigured HP laptop is available to manage video and audio during hybrid meetings. In particular, it can be connected to Zoom with the team's Jabra hardware (camera + microphone).
+
+The laptop's system is configured in the following way:
+
+- The operating system is a [Fedora linux](https://getfedora.org/)
+- There is only one account `naomod` with the password `naomod`
+- At startup, a script is launched in a terminal to make sure the webcam is always well configured for a wide angle − **this window should not be closed**
+- Wifi is configured to connect to _eduroam_, using Erwan's university credentials
+- Interesting installed applications are:
+  - **Firefox**, which has two bookmarked pages: the team zoom meeting join link, and the permanents zoom meeting join link
+  - **Zoom**, which is not configured with any account
+
+### Common problems and solutions
+
+> The camera output is completely black.
+
+Try unplugging/replugging the camera, and restart Zoom.
+
+> The wifi does not connect.
+
+Go into system parameters, then disable/enable Wifi.
+
+### Roadmap
+
+- Make the execution of the "wide angle" script transparent, instead having this ugly persistent console
+- Switch the system to English instead of French
+- Check that bluetooth works well with the Jabras

@@ -1,3 +1,5 @@
+## Arrival
+
 Welcome new NaoMod member!
 
 In the following pages you will find some needed information about your stay in NaoMod:
@@ -18,3 +20,12 @@ If you stay more than one month, here are the first tasks that you must do at th
 - Ask the [responsible for mailing lists](responsibilities) to be added to the [mailing lists](Internet-resources) (of the team, of the department, of the labs...)
 - Send to the [team mailing list](Internet-resources) an e-mail with your contacts: e-mail address for official communication, etc..
  
+
+## Departure
+
+- **TODO**: Give hardware to the hardware responsible ([see responsibilities][responsibilities])
+- **TODO**: Give the key to the department secretary
+- **TODO**: Give the card to the department secretary
+    - first, take your money back from the cafeteria
+- **TODO**: Give your new address to the department secretary (to
+forward mails)
