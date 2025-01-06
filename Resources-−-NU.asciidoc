@@ -4,7 +4,7 @@ As a member of Naomod, you are member of the https://www.ls2n.fr/[Laboratoire de
 For its internal online services, the LS2N relies on online facilities provided by Nantes Université.
 Accordingly, the LS2N can create Nantes Université online accounts for all its members.
 
-To ask for a Nantes Université online account, you can ask TODO
+To ask for a Nantes Université online account, you can ask Virginie DUPONT (Virginie.Dupont@univ-nantes.fr).
 
 == Faculté des Sciences et Techniques (FST)
 
@@ -29,8 +29,9 @@ If you do not have an account, you can try to reset your account from the izly w
 - *If you are _not_ from Nantes University, two possibilities*:
 ** _If you are a student_, then you need to ask your school administration for a document that proves that you are indeed a registered student in your school. 
 Then you can go at the reception desk at the first floor of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
-** _If you are not a student_, TODO?
-
+_Whatever the process, the most important is to make sure you are registered in the system as a 'student', to get the reduced fee!_
+_** _If you are not a student_, this is currently unclear.
+Probably the best is to ask for help at the reception desk at the first floor of the Lombarderie CROUS cafeteria.
 
 === Getting accesses to buildings 11 and 34
 
