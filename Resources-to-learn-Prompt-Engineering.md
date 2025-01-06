@@ -8,7 +8,9 @@ These are some of the most interesting resources to learn about prompt engineeri
 
 2. PE techniques
     1. [Lil's Log blog post](https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/)
-        This is a blog post from an OpenAI's engineer that summarizes everything about PE techniques, including interesting paper references for each one.
+        This blog post from an OpenAI's engineer summarizes everything about PE techniques, including interesting paper references for each one.
     2. [Prompting guide](https://www.promptingguide.ai/techniques)
         This guide includes extended explanations regarding each technique.
+3. Use cases and examples
+    1. The Uber Engineering blog has an interesting post on their use of [Prompt Engineering techniques](https://www.uber.com/en-BR/blog/introducing-the-prompt-engineering-toolkit)
 
