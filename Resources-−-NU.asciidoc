@@ -25,10 +25,10 @@ To get an izly account, a pre-requisite is to have a Nantes Université online a
 Then:
 
 - *If you are a Nantes Université employee or student*, you should have an izly account already attached to your university card.
-If you do not have an account, you can try to reset your account from the izly web page, or try to ask for help at the reception desk at the first floot of the Lombarderie CROUS cafeteria.
+If you do not have an account, you can try to reset your account from the izly web page, or try to ask for help at the reception desk at the first floor of the Lombarderie CROUS cafeteria.
 - *If you are _not_ from Nantes University, two possibilities*:
 ** _If you are a student_, then you need to ask your school administration for a document that proves that you are indeed a registered student in your school. 
-Finally you can go at the reception desk at the first floot of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
+Finally you can go at the reception desk at the first floor of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
 ** _If you are not a student_, TODO
 
 
