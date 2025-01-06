@@ -8,7 +8,7 @@ Two interesting services are:
 - A [CodiMD instance](https://codimd.math.cnrs.fr/), for instant collaborative editing / note-taking in Markdown,
 - An [Overleaf instance](https://plmlatex.math.cnrs.fr/login), instant collaborative editing of LaTeX documents.
 
-## Renater services
+## Renater services
 
 Renater provides a lot of services French universities, schools and institutes can use:
 
