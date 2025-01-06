@@ -1,9 +1,46 @@
-== Digital services 
+== Getting a Nantes Université online account
 
-List of available tools is available on the https://intraperso.univ-nantes.fr/outils-numeriques-2[intranet].
+As a member of Naomod, you are member of the https://www.ls2n.fr/[Laboratoire des Sciences du Numérique de Nantes (LS2N)].
+For its internal online services, the LS2N relies on online facilities provided by Nantes Université.
+Accordingly, the LS2N can create Nantes Université online accounts for all its members.
+
+To ask for a Nantes Université online account, you can ask TODO
+
+== Faculté des Sciences et Techniques (FST)
+
+=== CROUS cafeteria for lunch breaks
+
+The https://www.crous-nantes.fr/restaurant/resto-u-la-lombarderie/[Lombarderie CROUS cafeteria] is the easiest option to have lunch at the FST.
+
+- You pay a single price (~9€ for external people, 7.50€ for university employees, and 3.30€ for students), which gives you starter + main course + dessert.
+_Note that the price does not change if you choose to not take a starter and/or a dessert._
+- When entering the building, you can either follow the _student line_ (left when entering the building), which has more meal choices but usually a longer queue, or the _employee side_ (right when entering the building), with lesser meal choices but a shorter queue.
+
+You can pay either with your credit card (but force you to pay the "external people" price), or with an https://mon-espace.izly.fr/[izly account] associated with a CROUS-compatible card.
+
+==== Obtaining an izly account
+
+To get an izly account, a pre-requisite is to have a Nantes Université online account (see dedicated section).
+
+Then:
+
+- *If you are a Nantes Université employee or student*, you should have an izly account already attached to your university card.
+If you do not have an account, you can try to reset your account from the izly web page, or try to ask for help at the reception desk at the first floot of the Lombarderie CROUS cafeteria.
+- *If you are _not_ from Nantes University, two possibilities*:
+** _If you are a student_, then you need to ask your school administration for a document that proves that you are indeed a registered student in your school. 
+Finally you can go at the reception desk at the first floot of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
+** _If you are not a student_, TODO
 
 
-== Available co-working spaces
+=== Getting accesses to buildings 11 and 34
+
+You should ask *Laurine Crespin* (Laurine.Crespin@univ-nantes.fr), give her your name, affiliation and card number (visible below the barcode), and tell her you need both to access buildings 11 and 34, and to access one of the offices:
+
+- If you are a student, ask to access office 305,
+- If you are not a student, ask to access office 307.
+
+
+=== Available co-working spaces
 
 [cols="5*^"]
 |===
@@ -45,4 +82,10 @@ List of available tools is available on the https://intraperso.univ-nantes.fr/ou
 |
 
 |===
+
+
+== Digital services 
+
+List of available tools is available on the https://intraperso.univ-nantes.fr/outils-numeriques-2[intranet].
+
 
