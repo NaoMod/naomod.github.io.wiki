@@ -1,12 +1,14 @@
 == Getting a Nantes Université online account
 
 As a member of Naomod, you are member of the https://www.ls2n.fr/[Laboratoire des Sciences du Numérique de Nantes (LS2N)].
-For its internal online services, the LS2N relies on online facilities provided by Nantes Université.
+For its internal online services (such as the https://wiki.ls2n.fr/[LS2N wiki] or the https://grr.ls2n.fr/[LS2N room reservation system]), the LS2N relies on online facilities provided by https://www.univ-nantes.fr/[Nantes Université (NU)], which all require a Nantes Université online account.
 Accordingly, the LS2N can create Nantes Université online accounts for all its members.
 
 To ask for a Nantes Université online account, you can ask Virginie DUPONT (Virginie.Dupont@univ-nantes.fr).
 
 == Faculté des Sciences et Techniques (FST)
+
+Part of the team activity takes place at the https://sciences-techniques.univ-nantes.fr/[Faculté des Sciences et Techniques (FST)] on the https://sciences-techniques.univ-nantes.fr/actualites-agenda/acces-au-campus-lombarderie[Lombarderie Campus] of Nantes Université.
 
 === CROUS cafeteria for lunch breaks
 
@@ -87,8 +89,9 @@ If needed, for the buildings accesses you can also directly contact Nathalie RIG
 |===
 
 
-== Digital services 
+== Nantes Université online services and tools 
 
-List of available tools is available on the https://intraperso.univ-nantes.fr/outils-numeriques-2[intranet].
+Using your Nantes Université online account, you have access to different services and tools.
+Refer to https://intraperso.univ-nantes.fr/outils-numeriques-2[this page of the NU intranet].
 
 
