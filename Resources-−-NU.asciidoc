@@ -32,7 +32,7 @@ If you do not have an account, you can try to reset your account from the izly w
 ** _If you are a student_, then you need to ask your school administration for a document that proves that you are indeed a registered student in your school. 
 Then you can go at the reception desk at the first floor of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
 _Whatever the process, the most important is to make sure you are registered in the system as a 'student', to get the reduced fee!_
-_** _If you are not a student_, this is currently unclear.
+** _If you are not a student_, this is currently unclear.
 Probably the best is to ask for help at the reception desk at the first floor of the Lombarderie CROUS cafeteria.
 
 === Getting accesses to buildings 11 and 34
