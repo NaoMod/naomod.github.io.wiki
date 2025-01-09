@@ -4,7 +4,7 @@ As a member of Naomod, you are member of the https://www.ls2n.fr/[Laboratoire de
 For its internal online services (such as the https://wiki.ls2n.fr/[LS2N wiki] or the https://grr.ls2n.fr/[LS2N room reservation system]), the LS2N relies on online facilities provided by https://www.univ-nantes.fr/[Nantes Université (NU)], which all require a Nantes Université online account.
 Accordingly, the LS2N can create Nantes Université online accounts for all its members.
 
-To ask for a Nantes Université online account, you can ask Virginie DUPONT (Virginie.Dupont@univ-nantes.fr).
+To ask for a Nantes Université online account, you can ask Laurine CRESPIN (laurine.crespin@univ-nantes.fr).
 
 == Faculté des Sciences et Techniques (FST)
 
@@ -37,12 +37,12 @@ Probably the best is to ask for help at the reception desk at the first floor of
 
 === Getting accesses to buildings 11 and 34
 
-You should send an email to assistantsls2n-fst@univ-nantes.fr, give your name, affiliation and card number (visible below the barcode), and tell you need both to access *buildings 11 and 34*, and to access one of the offices:
+You should send an email to Laurine CRESPIN (laurine.crespin@univ-nantes.fr), give your name, affiliation and card number (visible below the barcode), and tell you need both to access *buildings 11 and 34*, and to access one of the offices:
 
 - If you are a student, ask to access *office 305*,
 - If you are not a student, ask to access *office 307*.
 
-If needed, for the buildings accesses you can also directly contact Nathalie RIGOLAGE (Nathalie.Rigolage@univ-nantes.fr).
+// If needed, for the buildings accesses you can also directly contact Nathalie RIGOLAGE (Nathalie.Rigolage@univ-nantes.fr).
 
 
 === Available co-working spaces
