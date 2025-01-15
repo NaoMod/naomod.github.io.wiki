@@ -22,7 +22,7 @@ Once you have chosen a Matrix homeserver, you need to use a Matrix client (playi
 
 For example, you can start Element in a web browser by going at [this address](https://app.element.io/). Then, when you sign in or when you create an account, you have to specify the Matrix homeserver you are using (same as typing the IMAP server of your email provider in an email client). For example if using the "matrix.org" homeserver, you can type `https://matrix.org/`, or if you are using TeDomum, you can type `https://tedomum.net/`.
 
-## Mailing lists
+## Mailing lists
 
 - NaoMod Mailing List: ls2n-naomod@univ-nantes.fr
 - NaoMod permanent-members only mailing list: naomod-per@univ-nantes.fr
