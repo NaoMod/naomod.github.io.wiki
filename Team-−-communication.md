@@ -1,4 +1,4 @@
-## Matrix
+## Matrix
 
 The internal communications within Naomod are managed using the [Matrix open protocol](https://matrix.org/).
 
