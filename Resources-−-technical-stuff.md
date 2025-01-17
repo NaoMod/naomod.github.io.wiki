@@ -1,6 +1,7 @@
 ## Good practices for visual modeling
 
 * Use open-source tools or at least open formats
+* Use a well-known modeling language, or define precise semantics for your syntactic elements
 * Put diagram elements as close as possible to each others, to reduce empty space
 * Use consistent rules for capitalization (e.g., all attributes in a class diagram start lower-case, and subwords are separated with CamelCase)
 
