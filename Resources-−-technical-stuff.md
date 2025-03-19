@@ -5,7 +5,9 @@
 * Put diagram elements as close as possible to each others, to reduce empty space
 * Use consistent rules for capitalization (e.g., all attributes in a class diagram start lower-case, and subwords are separated with CamelCase)
 
-## Repositories for public models
+## Repositories for public models and transformations
+
+The ATL model-to-model transformation zoo (library of ATL transformations, with the required input and output metamodels and models): https://eclipse.dev/atl/atltransformations/
 
 Our own "zoo" repository with model examples (This is great for models in the Ecore modeling language): https://github.com/atlanmod/atlantic-zoo/tree/main/AtlantEcore
 
