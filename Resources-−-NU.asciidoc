@@ -1,6 +1,6 @@
 == Getting a Nantes Université online account
 
-As a member of Naomod, you are member of the https://www.ls2n.fr/[Laboratoire des Sciences du Numérique de Nantes (LS2N)].
+As a member of Naomod, you are usually member of the https://www.ls2n.fr/[Laboratoire des Sciences du Numérique de Nantes (LS2N)].
 For its internal online services (such as the https://wiki.ls2n.fr/[LS2N wiki] or the https://grr.ls2n.fr/[LS2N room reservation system]), the LS2N relies on online facilities provided by https://www.univ-nantes.fr/[Nantes Université (NU)], which all require a Nantes Université online account.
 Accordingly, the LS2N can create Nantes Université online accounts for all its members.
 
