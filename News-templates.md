@@ -6,6 +6,6 @@ Paper accepted
 
 Project accepted
 
-* Project accepted: **"[Title]"** funded by [Call], coordinator: [Coordinator]
+* Project accepted: **"[Title]"** funded by [Call]. Coordinator: [Coordinator]
 * Example: 
-  * Project accepted: **"INS2I – International Relations FEI"** funded by the CNRS Single Call for Projects 2025, coordinator: Dalila Tamzalit
+  * Project accepted: **"INS2I – International Relations FEI"** funded by the CNRS Single Call for Projects 2025. Coordinator: Dalila Tamzalit
