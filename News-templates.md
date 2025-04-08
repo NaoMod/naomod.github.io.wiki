@@ -8,4 +8,4 @@ Project accepted
 
 * Project accepted: **"[Title]"** funded by [Call]. Coordinator: [Coordinator]
 * Example: 
-  * Project accepted: **"INS2I – International Relations FEI"** funded by the CNRS Single Call for Projects 2025. Coordinator: Dalila Tamzalit
+  * Project accepted: **"Migration of legacy Java applications to the Java 9 module system (2017) to reduce energy consumption and improve quality"** funded by the CNRS Single Call for Projects 2025 - INS2I – International Relations FEI. Coordinator: Dalila Tamzalit
