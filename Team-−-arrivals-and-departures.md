@@ -4,7 +4,7 @@ Welcome new NaoMod member!
 
 In the following pages you will find some needed information about your stay in NaoMod:
 
-- [Responsibilities](responsibilities) a.k.a. who to ask to
+- [[Responsibilities|Team − responsibilities]] a.k.a. who to ask to
 - [Practical information for IMT Atlantique](Practical-Information-for-IMT-Atlantique)
 - [Practical information for Nantes Université](Practical-Information-for-Nantes-Université)
 - [Internet resources](Internet-resources)
