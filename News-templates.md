@@ -9,3 +9,7 @@ Project accepted
 * Project accepted: **"[Title]"** funded by [Call]. Coordinator: [Coordinator]
 * Example: 
   * Project accepted: **"Migration of legacy Java applications to the Java 9 module system (2017) to reduce energy consumption and improve quality"** funded by the CNRS Single Call for Projects 2025 - INS2I – International Relations FEI. Coordinator: Dalila Tamzalit
+
+Visitors
+
+* Research visit: Yann-Gaël Guéhéneuc, Professor at Concordia University (Montreal, CA), from 7/4/2025 - to 18/4/2025. Funding: IUT Nantes
