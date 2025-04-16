@@ -16,4 +16,4 @@ Research visit
 
 Publication
 
-* Publication: Theme Section on Models and Evolution at the [Software and Systems Modeling](https://www.sosym.org/) (SoSyM) Journal. Guest editors: Dalila Tamzalit, Ludovico Iovino. https://link.springer.com/article/10.1007/s10270-025-01284-3
+* Publication: Theme Section on Models and Evolution at the Software and Systems Modeling (SoSyM) Journal. Guest editors: Dalila Tamzalit, Ludovico Iovino. https://link.springer.com/article/10.1007/s10270-025-01284-3
