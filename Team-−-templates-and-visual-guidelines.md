@@ -16,7 +16,7 @@ It can be copied and modified as you wish to adapt the logos and colors (among o
 
 ## Team Logo
 
-The team logo is the name of the team written with the `Comforta` font in Hex `#3c78d8` or RGB `60,120,216`.
+The team logo is the name of the team written with the `Comforta` font in Hex `#3c78d8` / RGB `60,120,216`.
 
 We use two distinct variants of the logo for light and dark backgrounds.
 
@@ -39,7 +39,7 @@ You can download the logo in multiple formats ([PDF](https://naomod.github.io/TO
 
 ## Team Colors
 
-The standard naomod logo uses Hex `#3c78d8` or RGB `60,120,216`
+The standard naomod logo uses Hex `#3c78d8` / RGB `60,120,216`
 
 
 ## Team Name
