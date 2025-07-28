@@ -4,7 +4,7 @@
 
 We provide a reference template for presentation with team logo, colors, etc.
 
-_TODO: Add the link to the standard team presentation template (Google Slides version)_
+[Google Slides For Presentations (Naomod version)](https://docs.google.com/presentation/d/130YAwL51wT8ocYQTWy4SRJ1fNeMsepoOK28wta5KVqc/edit?usp=drive_link)
 
 ### Beamer LaTeX
 
@@ -16,30 +16,23 @@ It can be copied and modified as you wish to adapt the logos and colors (among o
 
 ## Team Logo
 
-The team logo is the name of the team written with the `Comforta` font in Hex `#3c78d8` / RGB `60,120,216`.
-
-We use two distinct variants of the logo for light and dark backgrounds.
-
-_TODO: replace links below with actual pictures_
+The team logo is the name of the team written with the `Comforta` font.
 
 ### Light backgrounds
 
-![naomod logo for white background](https://naomod.github.io/TODO)
+We provide a naomod logo for white background (and possibly others).
 
-You can download the logo in multiple formats ([PDF](https://naomod.github.io/TODO), [SVG](https://naomod.github.io/TODO) or [PNG](https://naomod.github.io/TODO)).
+You can download the logo in multiple formats ([PDF](https://drive.google.com/file/d/1-97ZevpaonfTMrboq0fWXiTRjMHOTp82/view?usp=drive_link), [SVG](https://drive.google.com/file/d/1qGKHcSZ8jpy0_W8GCz6TOxSPMuK777uZ/view?usp=drive_link), [PNG](https://drive.google.com/file/d/1QXsvjV-PBRk_tr3S-WiE3o9wJDfe2H5g/view?usp=drive_link) or [JPG](https://drive.google.com/file/d/1UgPgVheKtuTxK10NXNuqVs34EcVRzmrr/view?usp=drive_link)).
 
 
 ### Dark backgrounds
 
-![naomod logo for dark background](https://naomod.github.io/TODO)
-
-
-You can download the logo in multiple formats ([PDF](https://naomod.github.io/TODO), [SVG](https://naomod.github.io/TODO) or [PNG](https://naomod.github.io/TODO)).
+We will provide a naomod logo for dark background in the future...
 
 
 ## Team Colors
 
-The standard naomod logo uses Hex `#3c78d8` / RGB `60,120,216`
+The standard naomod blue is Hex `#3c78d8` / RGB `60,120,216`
 
 
 ## Team Name
