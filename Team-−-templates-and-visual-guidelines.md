@@ -6,18 +6,19 @@ We provide a reference template for presentation with team logo, colors, etc.
 
 _TODO: Add the link to the standard team presentation template (Google Slides version)_
 
-### Beamer Latex
+### Beamer LaTeX
 
-We also provide a latex template for generating presentations in PDF. It can be copied and modified to adapt the logos and colors (among others).
+We also provide a LaTeX template (using Beamer) for generating full presentations in PDF.
+It can be copied and modified as you wish to adapt the logos and colors (among others).
 
-[Beamer Latex Template For Presentations (IMTA version)](https://www.overleaf.com/project/687e3c29b9a0c84145d4cb20)
+[Beamer LaTeX Template For Presentations (IMTA version)](https://www.overleaf.com/project/687e3c29b9a0c84145d4cb20)
 
 
 ## Team Logo
 
-The team logo is the name of the team written with the `Comforta` font in `#3c78d8`.
+The team logo is the name of the team written with the `Comforta` font in Hex `#3c78d8` or RGB `60,120,216`.
 
-We use two variants for light and dark backgrounds.
+We use two distinct variants of the logo for light and dark backgrounds.
 
 _TODO: replace links below with actual pictures_
 
@@ -38,10 +39,10 @@ You can download the logo in multiple formats ([PDF](https://naomod.github.io/TO
 
 ## Team Colors
 
-The naomod logo uses Hex `#3c78d8` or RGB `60,120,216`
+The standard naomod logo uses Hex `#3c78d8` or RGB `60,120,216`
 
 
-## Team Name Capitalization
+## Team Name
 
-The capitalization of the team name is not fixed yet.
-We use `naomod`, `Naomod` and `NaoMod`.
+The capitalization of the team name is not definitively fixed yet.
+You can use `naomod`, `Naomod` or `NaoMod` as you wish.
