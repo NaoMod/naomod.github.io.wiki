@@ -11,7 +11,7 @@ We provide a reference template for presentation with team logo, colors, etc.
 We also provide a LaTeX template (using Beamer) for generating full presentations in PDF.
 It can be copied and modified as you wish to adapt the logos and colors (among others).
 
-[Beamer LaTeX Template For Presentations (IMTA version)](https://www.overleaf.com/project/687e3c29b9a0c84145d4cb20)
+[Beamer LaTeX Template For Presentations (IMTA version)](https://www.overleaf.com/read/jkqzjsrkxpjx#f0eeff)
 
 
 ## Team Logo
