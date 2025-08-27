@@ -28,7 +28,7 @@ For example, you can start Element in a web browser by going at [this address](h
 
 While not impossible, there is unfortunately no fully automated way to migrate your account from the old homeserver to the new one. The TeDomum admin group has published [a short step-by-step guide to migrate to the new server](https://write.tedomum.net/tedomum/migrer-son-compte-matrix-vers-tedomum-fr) (in French). I have tested the process and it works, but the more rooms you want to keep, to more painful and time-consuming it is…
 
-Here is a rough translation of the step-by-step process, with Naomod-specific instructions plus a few tips of my own:
+**Suggested step-by-step process, with Naomod-specific instructions plus a few tips of my own:**
 
 1. Cleanup your current tedomum.net account: leave all rooms you don't want to keep in the new homeserver. I recommend you open options → « Sidebar » → tick « Display all rooms ». This makes it easier to not forget any room.
 
