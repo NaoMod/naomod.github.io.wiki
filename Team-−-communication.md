@@ -31,31 +31,23 @@ While not impossible, there is unfortunately no fully automated way to migrate y
 **Suggested step-by-step process, with Naomod-specific instructions plus a few tips of my own:**
 
 1. Cleanup your current `tedomum.net` account: leave all rooms you don't want to keep in the new homeserver. I recommend you open options → « Sidebar » → tick « Display all rooms ». This makes it easier to not forget any room.
-
 2. Export your encryption keys from the options (« Encryption » → « Export keys »). Be careful to write down the passphrase you use for your exported file.
-
 3. Ask a new `tedomum.fr` account to TeDomum admins. You can use [this web tool](https://aide.tedomum.net/) to start a discussion with an admin, just enter your name and press "OK". They will most likely ask you the user ID of your current `tedomum.net` Matrix account.
-
 4. Once you have your NEW `tedomum.fr` account, DO NOT DISCONNECT YOUR OLD TEDOMUM.NET ACCOUNT YET! Keep it open in an existing tab or in the desktop app, and open https://element.tedomum.fr/ in a _new tab_ in your browser, and login there using your NEW `tedomum.fr` account. You should at this point have two separate Element apps open on your computer, one with your OLD `tedomum.net` account, and a second with your NEW `tedomum.fr` account.
-
 5. With your NEW `tedomum.fr` account, import the encryption keys you had previously exported using the options (« Encryption » → « Export keys »). You will need the passphrase you specified during the export step.
-
 6. With your NEW `tedomum.fr` account, join the _Naomod public room_ (`#naomod:tedomum.fr`), and send a message there to ask to join the _Naomod Space_. Once you receive the invitation, accept it before continuing. If you are a Naomod permanent member, also ask to join the _Naomod Permanents Space_, and accept the invitation before continuing.
-
 7. With your OLD `tedomum.net` account, go through _each_ of your open rooms, and do the following:
-  1. Invite your NEW `tedomum.fr` account in the room. If you do not have rights to invite your NEW account, ask a room admin.
-  2. With your NEW `tedomum.fr` account, accept the invitation (in second Element window)
-  3. With your NEW `tedomum.fr` account, look at the message history in the room:
+  - Invite your NEW `tedomum.fr` account in the room. If you do not have rights to invite your NEW account, ask a room admin.
+  - With your NEW `tedomum.fr` account, accept the invitation (in second Element window)
+  - With your NEW `tedomum.fr` account, look at the message history in the room:
     - If you see messages, it means the room settings allow new accounts to read the history, which means you are fine 
     - If don't see any messages, this means the room settings does not allow you to access history from your NEW account. If you wish to store the message history for keepsakes, you can access the room with your OLD `tedomum.net` account, open the given room settings, and use the provided _Export_ action to obtain an HTML read-only version you can save where you want.
   4. With your OLD `tedomum.net` account, if you were _Administrator_ of the given room, set your NEW `tedomum.fr` account as _Administrator_.
   5. With your OLD `tedomum.net` account, leave the room (leaving only the NEW account in the room)
   
 8. With your NEW `tedomum.fr` account, double-check that everything is OK. You should have an OLD `tedomum.net` account with zero rooms, and a NEW `tedomum.fr` account with all your previous rooms − some with history available, some without.
-  
-8. Disconnect your OLD `tedomum.net` account from all devices/clients you were using. 
-
-9. Connect your NEW `tedomum.fr` account on all devices/clients you need. When asked, perform the account verification with "_another device_" and use the browser tab with your NEW `tedomum.fr` account to achieve the validation. This is important to make sure to replicate all your encryption keys and all your devices.
+9. Disconnect your OLD `tedomum.net` account from all devices/clients you were using. 
+10. Connect your NEW `tedomum.fr` account on all devices/clients you need. When asked, perform the account verification with "_another device_" and use the browser tab with your NEW `tedomum.fr` account to achieve the validation. This is important to make sure to replicate all your encryption keys and all your devices.
 
 Good luck and don't forget any step!
 
