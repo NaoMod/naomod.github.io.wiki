@@ -44,7 +44,7 @@ While not impossible, there is unfortunately no fully automated way to migrate y
       - If don't see any messages, this means the room settings does not allow you to access history from your NEW account. If you wish to store the message history for keepsakes, you can access the room with your OLD `tedomum.net` account, open the given room settings, and use the provided _Export_ action to obtain an HTML read-only version you can save where you want.
     4. With your OLD `tedomum.net` account, if you were _Administrator_ of the given room, set your NEW `tedomum.fr` account as _Administrator_.
     5. With your OLD `tedomum.net` account, leave the room (leaving only the NEW account in the room)
-  
+    6. With your NEW `tedomum.fr` account, if the room in a simple 1-1 direct message conversation with a single other person involved, send the commmand `/converttodm` to correctly display the room in the "People" part of your client.
 8. With your NEW `tedomum.fr` account, double-check that everything is OK. You should have an OLD `tedomum.net` account with zero rooms, and a NEW `tedomum.fr` account with all your previous rooms − some with history available, some without.
 9. Disconnect your OLD `tedomum.net` account from all devices/clients you were using. 
 10. Connect your NEW `tedomum.fr` account on all devices/clients you need. When asked, perform the account verification with "_another device_" and use the browser tab with your NEW `tedomum.fr` account to achieve the validation. This is important to make sure to replicate all your encryption keys and all your devices.
