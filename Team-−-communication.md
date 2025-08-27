@@ -24,11 +24,7 @@ For example, you can start Element in a web browser by going at [this address](h
 
 ### tedomum.net → tedomum.fr migration (08/2025)
 
-Dear Naomoders, very important changes are ongoing in the main account providers we are currently using for Matrix (Element) messaging. ⚠️ _Please read carefully_ ⚠️.
-
-First and foremost, **the tedomum.net Matrix homeserver that many of us are using for accounts will be shutting down on november 30,** and will be replaced by a new Matrix homeserver with domain **tedomum.fr**. This is (briefly) explained in [this blog post of the TeDomum team](https://write.tedomum.net/tedomum/evolution-majeure-de-nos-services-matrix) (in French), where they mention difficulties to manage large amount of users due to spam robots. From this difficult situation, their choice is to "start over" with a brand new homeserver with stricter quotas, and that can only be joined with an invitation (or for any human who already had a tedomum.net account).
-
-Naomod members impacted by this change: Dalila, Erwan, Gerson, Henri, Hiba, Hugo, Jean-Marie, Théo, Yasmina 
+**The tedomum.net Matrix homeserver that many of us are using for accounts will be shutting down on 30/11/2025** and will be replaced by a new Matrix homeserver with domain **tedomum.fr**. This is (briefly) explained in [this blog post of the TeDomum team](https://write.tedomum.net/tedomum/evolution-majeure-de-nos-services-matrix) (in French), where they mention difficulties to manage large amount of users due to spam robots. From this difficult situation, their choice is to "start over" with a brand new homeserver with stricter quotas, and that can only be joined with an invitation (or for any human who already had a tedomum.net account).
 
 While not impossible, there is unfortunately no fully automated way to migrate your account from the old homeserver to the new one. The TeDomum admin group has published [a short step-by-step guide to migrate to the new server](https://write.tedomum.net/tedomum/migrer-son-compte-matrix-vers-tedomum-fr) (in French). I have tested the process and it works, but the more rooms you want to keep, to more painful and time-consuming it is…
 
