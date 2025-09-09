@@ -43,7 +43,23 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |2005
 |BU FST
 
+|Title
+|Authors
+|Year
+|Location
+
+
 |===
 
 
 == Software testing
+
+|Introduction to Software Testing
+|Paul Ammann, Jeff Offutt
+|2017
+|BU FST
+
+|Introduction to Combinatorial Testing
+|Richard Kuhn, Raghu N. Kacker, Yu Lei
+|2013
+|BU FST (_order in progress on 9/9/25_)
