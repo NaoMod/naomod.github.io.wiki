@@ -13,13 +13,18 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |Year
 |Location
 
-|Ingénierie dirigée par les modèles : des concepts à la pratique 
-|Jean-Marc Jézéquel, Benoît Combemale, Didier Vojtisek
-|2012
-|BU FST
+|Domain-Specific Languages
+|Andrzej Wąsowski, Thorsten Berger
+|2023
+|BU FST (_order passed on 9/9/25_)
 
 |Model-driven software engineering in practice 
 |Marco Brambilla, Jordi Cabot, Manuel Wimmer
+|2017
+|BU FST
+
+|Engineering modeling languages : turning domain knowledge into tools 
+|Benoît Combemale, Robert France, Jean-Marc Jézéquel, Bernhard Rumpe, James Steel, Didier Vojtisek
 |2017
 |BU FST
 
@@ -28,14 +33,14 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |2013
 |BU FST
 
+|Ingénierie dirigée par les modèles : des concepts à la pratique 
+|Jean-Marc Jézéquel, Benoît Combemale, Didier Vojtisek
+|2012
+|BU FST
+
 |Domain-specific languages 
 |Martin Fowler, Rebecca Parsons
 |2011
-|BU FST
-
-|Engineering modeling languages : turning domain knowledge into tools 
-|Benoît Combemale, Robert France, Jean-Marc Jézéquel, Bernhard Rumpe, James Steel, Didier Vojtisek
-|2017
 |BU FST
 
 |MDA en action : ingénierie logicielle guidée par les modèles 
@@ -43,11 +48,6 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |2005
 |BU FST
 
-
-|Domain-Specific Languages
-|Andrzej Wąsowski, Thorsten Berger
-|2023
-|BU FST (_order passed on 9/9/25_)
 
 
 |===
