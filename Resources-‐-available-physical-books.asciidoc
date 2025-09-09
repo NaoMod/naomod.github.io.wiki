@@ -15,7 +15,7 @@ If you need a book but you don't have access to the library (eg. you are IMT-A a
 |Year
 |Location
 
-|Domain-Specific Languages
+|Domain-Specific Languages: Effective modeling, automation, and reuse
 |Andrzej Wąsowski, Thorsten Berger
 |2023
 |BU FST (_order passed on 9/9/25_)
