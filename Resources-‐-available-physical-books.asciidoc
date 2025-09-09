@@ -2,7 +2,9 @@
 
 This page tries to list physical books related to Naomod topics that are available somewhere in the laboratory.
 
-If you need a book, ask to the team permanents and they can send a buy request to the  
+If you need a book not in this list, ask to the team permanents and they can send a buy request to one of the libraries.
+
+If you need a book but you don't have access to the library (eg. you are IMT-A and you need an FST book), ask to someone who can.
 
 == Model-driven engineering (MDE) / Domain-specific Languages (DSLs)
 
