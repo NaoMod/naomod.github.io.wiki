@@ -43,16 +43,24 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |2005
 |BU FST
 
-|Title
-|Authors
-|Year
-|Location
+
+|Domain-Specific Languages
+|Andrzej Wąsowski, Thorsten Berger
+|2023
+|BU FST (_order passed on 9/9/25_)
 
 
 |===
 
 
 == Software testing
+
+[%header,cols="1,1,1,1"] 
+|===
+|Title
+|Authors
+|Year
+|Location
 
 |Introduction to Software Testing
 |Paul Ammann, Jeff Offutt
@@ -62,4 +70,6 @@ If you need a book, ask to the team permanents and they can send a buy request t
 |Introduction to Combinatorial Testing
 |Richard Kuhn, Raghu N. Kacker, Yu Lei
 |2013
-|BU FST (_order in progress on 9/9/25_)
+|BU FST (_order passed on 9/9/25_)
+
+|===
