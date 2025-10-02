@@ -97,6 +97,13 @@ a|
 | December
 | March
 
+| FSE
+| ACM International Conference on the Foundations of Software Engineering  
+| SE
+| September
+| December
+| July
+
 | EASE
 | International Conference on Evaluation and Assessment in Software Engineering
 | SE
