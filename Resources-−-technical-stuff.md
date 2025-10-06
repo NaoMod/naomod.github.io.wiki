@@ -1,4 +1,13 @@
-## Repositories for public models
+## Good practices for visual modeling
+
+* Use open-source tools or at least open formats
+* Use a well-known modeling language, or define precise semantics for your syntactic elements
+* Put diagram elements as close as possible to each others, to reduce empty space
+* Use consistent rules for capitalization (e.g., all attributes in a class diagram start lower-case, and subwords are separated with CamelCase)
+
+## Repositories for public models and transformations
+
+The ATL model-to-model transformation zoo (library of ATL transformations, with the required input and output metamodels and models): https://eclipse.dev/atl/atltransformations/
 
 Our own "zoo" repository with model examples (This is great for models in the Ecore modeling language): https://github.com/atlanmod/atlantic-zoo/tree/main/AtlantEcore
 

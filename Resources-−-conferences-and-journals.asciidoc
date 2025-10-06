@@ -1,5 +1,6 @@
 == Other lists
 
+* https://se-deadlines.github.io/[Software Engineering Research Venues Deadlines]
 * https://madhunimmo.github.io/plse-deadlines[PLSE Conference Deadlines]
 * https://www.fmeurope.org/feature/upcoming_conferences/[Upcoming Formal Methods Events]
 * https://docs.google.com/spreadsheets/d/1SS_O_dsXVoLTlCvREHuG59qKZlCBUeI2JDJFgplrOvQ/edit#gid=0[Software engineering conferences and journals]
@@ -87,6 +88,27 @@ a|
 | December
 | April
 
+| SANER
+| IEEE International Conference on Software Analysis, Evolution and Reengineering
+| SE
+| October
+| December
+| March
+
+| FSE
+| ACM International Conference on the Foundations of Software Engineering  
+| SE
+| September
+| December
+| July
+
+| EASE
+| International Conference on Evaluation and Assessment in Software Engineering
+| SE
+| January
+| March
+| June
+
 |===
 
 == By deadline
@@ -100,6 +122,7 @@ a|
 a|
 a|
 - ECMFA (round 1)
+- EASE
 
 
 |February
@@ -163,6 +186,7 @@ a|
 a|
 - SAC
 - FASE
+- SANER
 a|
 
 

@@ -26,7 +26,7 @@ If someone with an assigned office is absent, his/her spot can be used for the d
 - **Lunch**: at the CROUS Lombarderie campus restaurant (or the CROUS Tertre when Lombarderie is closed during summer)
 - **Available working areas**: 
   - Naomod offices, where there are both _assigned_ spots (currently, 4), and _free-to-use_ spots (currently, 3).
-  - [Shared coworking offices of the laboratory](https://github.com/NaoMod/naomod.github.io/wiki/Co%E2%80%90working-spaces-at-FST), if not currently full or used for internships/visitors
+  - [Shared coworking offices of the laboratory](https://github.com/NaoMod/naomod.github.io/wiki/Resources-%E2%88%92-NU#available-co-working-spaces), if not currently full or used for internships/visitors
 
 
 ### Schedule and organization
