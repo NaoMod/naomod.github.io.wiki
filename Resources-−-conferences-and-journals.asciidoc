@@ -34,25 +34,23 @@ a|
 a| 
 - January (round 1), 
 - April (round 2)
-| July
+| June-July
 
 | STAF workshops
 | 
 | MDE and many things
 | May
 | June
-| July
+| June-July
 
 | SLE
 | International Conference on Software Language Engineering
 | SLE
 a| 
-- April (round 1), 
-- June (round 2)
+- March
 a| 
-- May (round 1), 
-- August (round 2)
-| October−December
+- April
+| June-July
 
 | ASE
 | International Conference on Automated Software Engineering
@@ -112,13 +110,14 @@ a|
 
 |March
 a|
+- SLE
 a|
 
 
 |April
 a|
+- SLE
 - MODELS
-- SLE (round 1)
 - SEEA
 a|
 - ECMFA (round 2)
@@ -130,13 +129,11 @@ a|
 - ER
 - STAF workshops
 a|
-- SLE (round 1)
 - SEEA
 
 
 |June
 a|
-- SLE (round 2)
 a|
 - MODELS
 - STAF workshops
@@ -153,7 +150,6 @@ a|
 |August
 a|
 a|
-- SLE (round 2)
 - MODELS Workshops
 
 
