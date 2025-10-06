@@ -85,18 +85,7 @@ In addition to any material he/she may require to present (the website of the to
 
 ### Paper of the week
 
-A _paper of the week_ presentation should summarize/explain/comment one existing research paper fitting in one of the following themes :
-
-- **Digital twins**
-- **Machine Learning**, more precisely one of:
-  - Machine Learning for Software Engineering
-  - Software Engineering for Machine Learning
-- **Sustainability**, more precisely one of:
-  - Sustainability for/of Software Engineering
-  - Software Engineering for Sustainability
-
-If judged relevant and/or useful, the rule above can be ignored and the talk can be about ongoing research work, research ideas, or can be a rehearsal of an upcoming important presentation.
-
+A _paper of the week_ presentation should summarize/explain/comment one existing research paper fitting in one of the team research topics. If judged relevant and/or useful, the talk can be about ongoing research work, research ideas, subjects related to the working environment, or can be a rehearsal of an upcoming important presentation.
 
 ## "Show and Tell"
 
