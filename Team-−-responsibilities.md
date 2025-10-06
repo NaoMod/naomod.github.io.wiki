@@ -8,9 +8,9 @@
 | LS2N liaison                            | Gerson        |
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
+| https://mastodon.acm.org/@naomod        | Massimo       |
 | https://x.com/naomod_team               | Hugo          |
 | https://www.atlanmod.org/               | Gerson        |
-| https://lowcomote.eu/                   | Theo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Hardware                                | Hugo & Erwan  |
