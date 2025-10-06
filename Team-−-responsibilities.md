@@ -15,6 +15,6 @@
 | Matrix                                  | Erwan         |
 | Hardware                                | Hugo & Erwan  |
 | Team activity calendar                  | Hugo          |
-| https://github.com/NaoMod               | James         |
-| https://gitlab.univ-nantes.fr/naomod    | ???           |
-| https://github.com/NaoMod/naomod.github.io/wiki | Théo  |
+| https://github.com/NaoMod               | Julien        |
+| https://gitlab.univ-nantes.fr/naomod    | Gerson        |
+| https://github.com/NaoMod/naomod.github.io/wiki | Erwan |
