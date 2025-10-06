@@ -18,3 +18,9 @@
 | https://github.com/NaoMod               | Julien        |
 | https://gitlab.univ-nantes.fr/naomod    | Gerson        |
 | https://github.com/NaoMod/naomod.github.io/wiki | Erwan |
+-----------------------------------------------------------
+
+| Task                                    | Responsible   |
+| --------------------------------------- | ------------- |
+| Team seminar 2024                       | Massimo & Erwan |
+| Team seminar 2025                       | Theo & Matthew |
