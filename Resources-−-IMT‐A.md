@@ -178,6 +178,7 @@ Note that most room identifiers include:
 - the **size** of the zoom (_eg. `NA-C114-8` is located in building C in room C114, and can hold 8 people_) , 
 - whether the room is equipped for **video conferencing**, written as `VC` (_eg. `NA-A125-16-VC` is located in building A in room A125, can hold 16 people, and is equipped for video conferencing_)
 
+For booking rooms in the library you can use this website: https://reservation.imt-atlantique.fr/
 
 ## Misc
 
