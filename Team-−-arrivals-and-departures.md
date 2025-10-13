@@ -17,7 +17,7 @@ If you stay more than one month, here are the first tasks that you must do at th
 - Contact [Virginie Dupont](https://www.ls2n.fr/annuaire/Virginie%20DUPONT/) to get documents to join the LS2N laboratory
 - Ask the [[responsible for mailing lists|Team − responsibilities]] to be added to the [[mailing lists|Team − communication]] (of the team, of the department, of the labs...)
 - Send to the [[team mailing list|Team − communication]] an e-mail with your contacts: e-mail address for official communication, etc..
- 
+- Send a photo to the [[website responsible|Team − responsibilities]] for updating the team members list in the Naomod website.
 
 ## Departure
 
