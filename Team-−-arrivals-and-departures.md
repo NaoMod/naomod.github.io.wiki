@@ -2,12 +2,6 @@
 
 Welcome new NaoMod member!
 
-In the following pages you will find some needed information about your stay in NaoMod:
-
-- [[Responsibilities|Team − responsibilities]] a.k.a. who to ask to
-- [[Practical information for IMT Atlantique|Resources − IMT‐A]]
-- [[Practical information for Nantes Université|Resources − NU]]
-
 If you stay more than one month, here are the first tasks that you must do at the start of your contract:
 
 - Learn about Matrix [[here|Team − communication]], and ask for an invite to the Naomod space from the [[Matrix responsible|Team − responsibilities]]
@@ -17,6 +11,12 @@ If you stay more than one month, here are the first tasks that you must do at th
 - Send to the [[team mailing list|Team − communication]] an e-mail with your contacts: e-mail address for official communication, etc..
 - Send a photo to the [[website responsible|Team − responsibilities]] for updating the team members list in the Naomod website.
 - Check with your supervisor about the hardware you will need.
+
+In the following pages you will find some needed information about your stay in NaoMod:
+
+- [[Responsibilities|Team − responsibilities]] a.k.a. who to ask to
+- [[Practical information for IMT Atlantique|Resources − IMT‐A]]
+- [[Practical information for Nantes Université|Resources − NU]]
 
 ## Departure
 
