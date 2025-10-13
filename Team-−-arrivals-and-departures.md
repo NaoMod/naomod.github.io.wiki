@@ -7,8 +7,6 @@ In the following pages you will find some needed information about your stay in 
 - [[Responsibilities|Team − responsibilities]] a.k.a. who to ask to
 - [[Practical information for IMT Atlantique|Resources − IMT‐A]]
 - [[Practical information for Nantes Université|Resources − NU]]
-- [[Other Resources|Resources − other institutional services]]
-- [[Housing in Nantes]]
 
 If you stay more than one month, here are the first tasks that you must do at the start of your contract:
 
