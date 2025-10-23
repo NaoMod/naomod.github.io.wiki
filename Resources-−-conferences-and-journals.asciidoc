@@ -4,6 +4,7 @@
 * https://madhunimmo.github.io/plse-deadlines[PLSE Conference Deadlines]
 * https://www.fmeurope.org/feature/upcoming_conferences/[Upcoming Formal Methods Events]
 * https://docs.google.com/spreadsheets/d/1SS_O_dsXVoLTlCvREHuG59qKZlCBUeI2JDJFgplrOvQ/edit#gid=0[Software engineering conferences and journals]
+* http://wikicfp.com/cfp/call?conference=software%20engineering&skip=1[WikiCFP Software Engineering]
 
 == By conference
 
