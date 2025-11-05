@@ -28,7 +28,14 @@ Then:
 
 - *If you are a Nantes Université employee or student*, you should have an izly account already attached to your university card.
 If you do not have an account, you can try to reset your account from the izly web page, or try to ask for help at the reception desk at the first floor of the Lombarderie CROUS cafeteria.
-- *If you are _not_ from Nantes University, two possibilities*:
+- *If you are from IMT-A*, you should be able to activate an Izly account by ticking a checkbox in the https://pairuc.imt-atlantique.fr/rucadmin/entry/vue-perso.php[pairuc interface] like so:
++
+image::images/pairuc-crous.png[]
++
+You should then eventually receive an email from Izly (may take up to 24h) to create your account, and you should then be able to pay in any CROUS cafeteria using your IMT-A access card (with the student price if you are a student).
++
+TIP: If this does not work, in last resort you can follow the last case below.
+- *If you are _not_ from Nantes University or IMT-A, two possibilities*:
 ** _If you are a student_, then you need to ask your school administration for a document that proves that you are indeed a registered student in your school. 
 Then you can go at the reception desk at the first floor of the Lombarderie CROUS cafeteria, show your document and ask either to activate your IMT-A card with a new izly student account, or if this does not work ask for a separate CROUS student card.
 _Whatever the process, the most important is to make sure you are registered in the system as a 'student', to get the reduced fee!_
