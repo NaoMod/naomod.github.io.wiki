@@ -22,10 +22,6 @@ You can pay either with your credit card (but force you to pay the "external peo
 
 ==== Obtaining an izly account
 
-To get an izly account, a pre-requisite is to have a Nantes Université online account (see dedicated section).
-
-Then:
-
 - *If you are a Nantes Université employee or student*, you should have an izly account already attached to your university card.
 If you do not have an account, you can try to reset your account from the izly web page, or try to ask for help at the reception desk at the first floor of the Lombarderie CROUS cafeteria.
 - *If you are from IMT-A*, you should be able to activate an Izly account by ticking a checkbox in the https://pairuc.imt-atlantique.fr/rucadmin/entry/vue-perso.php[pairuc interface] like so:
