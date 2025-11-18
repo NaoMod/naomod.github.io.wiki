@@ -111,6 +111,7 @@
           - Réductions éventuelles / carte de fidélité :
           - Imputation de la mission : Quel budget finance la mission ?
           - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
+          - Demande d'avance ?
           - Si cours à remplacer, préciser le nom du remplaçant :
       - For conferences, you must also detail services included in the price
 
