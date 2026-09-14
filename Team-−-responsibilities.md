@@ -13,6 +13,7 @@
 | https://www.atlanmod.org/               | Gerson        |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
+| Mailing Lists                           | Massimo       |
 | Hardware                                | Hugo & Erwan  |
 | Team activity calendar                  | Hugo          |
 | https://github.com/NaoMod               | Julien        |
