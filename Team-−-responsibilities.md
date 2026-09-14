@@ -2,7 +2,7 @@
 | --------------------------------------- | ------------- |
 | **General**                             |               |
 | Team responsible                        | Massimo       |
-| Team adjoint responsible                | Gerson        |
+| Team adjoint responsible                | Jean-Marie    |
 | Meeting organization                    | Erwan         |
 | IMT booking                             | Theo          |
 | LS2N liaison                            | Dalila        |
