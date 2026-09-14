@@ -9,7 +9,7 @@
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
 | https://mastodon.acm.org/@naomod        | Massimo       |
-| https://x.com/naomod_team               | Hugo          |
+| Linkedin                                | Hugo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Mailing Lists                           | Massimo       |
