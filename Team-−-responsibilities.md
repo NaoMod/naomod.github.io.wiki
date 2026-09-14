@@ -10,7 +10,6 @@
 | https://naomod.github.io/               | Matthew       |
 | https://mastodon.acm.org/@naomod        | Massimo       |
 | https://x.com/naomod_team               | Hugo          |
-| https://www.atlanmod.org/               | Gerson        |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
 | Mailing Lists                           | Massimo       |
