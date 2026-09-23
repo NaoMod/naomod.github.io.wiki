@@ -7,7 +7,7 @@
       - Massimo: B229
       - Gerson: B207
       - Department Secretary (Catherine): B214
-      - Meeting rooms: B218, C114, C108
+      - Meeting rooms: C114, A125, A123, A119, C023, B320
       - Coffee/fridge/printer/mailbox room: B212a
       - Toilets: B235, A237, A109
 
@@ -111,6 +111,7 @@
           - Réductions éventuelles / carte de fidélité :
           - Imputation de la mission : Quel budget finance la mission ?
           - Estimation du coût total de la mission : (prix voyage + montant inscription + indemnités journalières)
+          - Demande d'avance ?
           - Si cours à remplacer, préciser le nom du remplaçant :
       - For conferences, you must also detail services included in the price
 

@@ -2,17 +2,17 @@
 | --------------------------------------- | ------------- |
 | **General**                             |               |
 | Team responsible                        | Massimo       |
-| Team adjoint responsible                | Gerson        |
+| Team adjoint responsible                | Jean-Marie    |
 | Meeting organization                    | Erwan         |
 | IMT booking                             | Theo          |
 | LS2N liaison                            | Dalila        |
 | **Websites**                            |               |
 | https://naomod.github.io/               | Matthew       |
 | https://mastodon.acm.org/@naomod        | Massimo       |
-| https://x.com/naomod_team               | Hugo          |
-| https://www.atlanmod.org/               | Gerson        |
+| Linkedin                                | Hugo          |
 | **Resources**                           |               |
 | Matrix                                  | Erwan         |
+| Mailing Lists                           | Massimo       |
 | Hardware                                | Hugo & Erwan  |
 | Team activity calendar                  | Hugo          |
 | https://github.com/NaoMod               | Julien        |
