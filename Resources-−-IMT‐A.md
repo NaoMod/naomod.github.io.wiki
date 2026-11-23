@@ -77,20 +77,21 @@
           - ask for the password to the help desk at the entrance
 
   - Printer
-      - MultiDAPI2 (192.168.80.26)
+      - MultiDAPI2 in B212A (RICOH MP C3004ex PS) : IP 10.144.11.17 (from 26/11/2026 and no more 192.168.80.26)
           - Automatic configuration as network printer on *\\\\imprimantes*
           - If needed, more information on the printers:
             <https://intranet.imt-atlantique.fr/wp-content/uploads/2016/12/ConnexionImprimanteNantes.pdf.pdf>
           - Manual setup on Linux with CUPS:
               - go to <http://localhost:631> then administration and add a printer
               - Complete the form with the following information: 
-                - URI: `socket://192.168.80.26`
+                - URI: `socket://10.144.11.17`
                 - Name, Description and Location: whatever you want
                 - Brand: Ricoh
                 - Model: Ricoh PDF Printer
           - Manual setup on macOS: 
               - download these drivers: http://support.ricoh.com/bb/html/dr_ut_e/re2/model/mpc3004ex/mpc3004ex.htm?lang=fr
-              - add the printer using the address 192.168.80.26 and the protocol LDP (update July 2023)
+              - add the printer using the address 10.144.11.17 and the protocol LDP (update July 2023)
+      - MultiDAPI in C025A (RICOH IM C3000) : IP 10.144.11.16.
 
   - Snail mail
       - you can leave it to the secretary
