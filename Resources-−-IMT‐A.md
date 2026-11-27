@@ -91,6 +91,7 @@
           - Manual setup on macOS: 
               - download these drivers: http://support.ricoh.com/bb/html/dr_ut_e/re2/model/mpc3004ex/mpc3004ex.htm?lang=fr
               - add the printer using the address 10.144.11.17 and the protocol LDP (update July 2023)
+              - select as driver the model "RICOH MP C3004ex PS"
       - MultiDAPI in C025A (RICOH IM C3000) : IP 10.144.11.16.
 
   - Snail mail
