@@ -11,7 +11,7 @@ The weekly meetup takes place in a meeting room either at the IMT-A or at the FS
   - [View as HTML](https://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.html)
   - [ICS permalink](http://z.imt.fr/home/theo.le-calvar@imt-atlantique.fr/R%C3%A9servation%20r%C3%A9union%20naomod.ics) 
 
-Starting September 2024, **the team meetup takes place at the FST the first Monday of each month** (eg. September 2, October 7, November 4, and so on).
+Starting January 2027, **the team meetup takes place at the FST the first Thursday of each month**.
 
 #### IMT-A
 
@@ -31,22 +31,20 @@ If someone with an assigned office is absent, his/her spot can be used for the d
 
 ### Schedule and organization
 
-- **Date**: every Monday at 9:30am
+- **Date**: every Thursday at 10:00am
 - **Program (in this order)** :
   - Weekly seminar: 30 minutes slot (~15 minutes for the talk, ~15 minutes for discussions)
   - "Show and Tell": 30 minutes slot
   - Permanent members meeting: 30 minutes slot
 
-_Note: whatever happens, the meetup starts at 9:30am (eg. if no seminar is planned, the "Show and Tell" starts earlier)_
+_Note: whatever happens, the meetup starts at 10:00am (eg. if no seminar is planned, the "Show and Tell" starts earlier)_
 
 ### Remote participation
 
-It is possible to participate remotely to a meetup using Zoom.
+It is possible to participate remotely to a meetup using Visio.
 
-1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room, then use the URL in said Matrix room to join with Zoom.
-2. If you are in the physical meeting room, and someone wishes to join remotely:
-    - Either the room has a visio system, and you can call `213.244.140.110` (which is the Zoom server in Germany)
-    - Or the room has no visio system, in which case use the dedicated laptop with Jabra hardware (IMT-A only) 
+1. If you are joining remotely, mention it in advance in the _Team meetings_ Matrix room, then use the URL in said Matrix room to join with Visio.
+2. If you are in the physical meeting room, and someone wishes to join remotely: **it depends**, hopefully this gets clarified during 2027…
 
 
 
